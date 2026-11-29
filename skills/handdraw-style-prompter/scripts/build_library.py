@@ -291,8 +291,8 @@ dialog img{{display:block;max-width:100%;max-height:60vh;margin:auto;object-fit:
 .visual-strip-grid{{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;align-items:stretch}}
 .visual-strip-card{{display:flex;flex-direction:column;width:100%;margin:0;padding:0;border:1px solid #e3d6cc;border-radius:10px;background:#fffdf9;overflow:hidden;cursor:zoom-in;text-align:left;box-shadow:0 1px 5px rgba(36,33,30,0.06);transition:transform .15s,box-shadow .15s,border-color .15s}}
 .visual-strip-card:hover{{transform:translateY(-2px);border-color:#d98e7a;box-shadow:0 6px 16px rgba(183,66,39,0.12)}}
-.visual-strip-media{{position:relative;width:100%;aspect-ratio:4/3;background:#efeae0;overflow:hidden}}
-.visual-strip-media img{{display:block;width:100%;height:100%;object-fit:cover}}
+.visual-strip-media{{position:relative;width:100%;aspect-ratio:1/1;background:#efeae0;overflow:hidden;display:flex;align-items:center;justify-content:center}}
+.visual-strip-media img{{display:block;width:100%;height:100%;object-fit:contain}}
 .visual-strip-pill{{position:absolute;top:6px;left:6px;padding:1px 7px;border-radius:999px;background:rgba(183,66,39,0.92);color:#fff;font-size:10.5px;font-weight:750}}
 .visual-strip-pill.is-community{{background:rgba(47,93,80,0.92)}}
 .visual-strip-pill.is-insp{{background:rgba(23,21,19,0.78)}}
@@ -307,8 +307,8 @@ dialog img{{display:block;max-width:100%;max-height:60vh;margin:auto;object-fit:
 .exclusive-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;align-items:start}}
 .exclusive-card{{display:flex;flex-direction:column;width:100%;margin:0;padding:0;border:1px solid #e3d6cc;border-radius:12px;background:#fffdf9;box-shadow:0 2px 8px rgba(36,33,30,0.06);overflow:hidden;cursor:zoom-in;text-align:left;transition:transform .15s,box-shadow .15s,border-color .15s}}
 .exclusive-card:hover{{transform:translateY(-2px);border-color:#d98e7a;box-shadow:0 8px 20px rgba(183,66,39,0.12)}}
-.exclusive-card-media{{position:relative;width:100%;aspect-ratio:4/3;background:#efeae0;overflow:hidden}}
-.exclusive-card-media img{{display:block;width:100%;height:100%;object-fit:cover}}
+.exclusive-card-media{{position:relative;width:100%;aspect-ratio:1/1;background:#efeae0;overflow:hidden;display:flex;align-items:center;justify-content:center}}
+.exclusive-card-media img{{display:block;width:100%;height:100%;object-fit:contain}}
 .exclusive-card-badge{{position:absolute;top:8px;left:8px;padding:2px 8px;border-radius:999px;background:rgba(183,66,39,0.92);color:#fff;font-size:11px;font-weight:750}}
 .exclusive-card-badge.is-community{{background:rgba(47,93,80,0.92)}}
 .exclusive-card-body{{padding:10px 12px;display:flex;flex-direction:column;gap:4px}}
