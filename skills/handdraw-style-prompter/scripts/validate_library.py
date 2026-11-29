@@ -14,7 +14,7 @@ from layout_library import load_layouts
 from style_asset_paths import bucket_name, grid_path, single_path
 
 SKILL = Path(__file__).resolve().parents[1]
-GRAPHIC_TEXT_SUFFIX = "【如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】"
+GRAPHIC_TEXT_SUFFIX = "【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】"
 
 
 def fail(message: str) -> None:
