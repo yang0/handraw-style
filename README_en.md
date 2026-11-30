@@ -20,7 +20,7 @@
 
 > **Struggling to describe art styles? Trouble structuring visual layouts? Simply pick an index number to generate highly recognizable AI image prompts.**
 
-This repository curates **365 distinct hand-drawn and realistic visual styles** (supporting both `FA`~`FI` category IDs and legacy `001`–`373`), **170 composition layout patterns** (`SC-*` Social Cards, `IG-*` Infographics, `SB-*` Comic Storyboards, `IP-*` IP Design, `EC-*` E-commerce), and **36 curated classic monochrome colors** (`C-01`–`C-36`).
+This repository curates **365 distinct hand-drawn and realistic visual styles** (supporting both `FA`~`FI` category IDs and legacy `001`–`373`), **188 composition layout patterns** (`SC-*` Social Cards, `IG-*` Infographics, `SB-*` Comic Storyboards, `IP-*` IP Design, `EC-*` E-commerce, `LG-*` Logo Design), and **36 curated classic monochrome colors** (`C-01`–`C-36`).
 
 Whether you are crafting social media post covers, educational infographics, architectural comparisons, or multi-panel narrative comics, you no longer need to memorize obscure art history terminology or struggle with complex compositions. **Simply choose a style number, layout ID, and theme color, supply your topic, and instantly get verified, high-fidelity bilingual prompts ready to paste into Midjourney, DALL-E 3, Flux, Stable Diffusion, or any other image generator.**
 
@@ -46,7 +46,7 @@ Whether you are crafting social media post covers, educational infographics, arc
 | Creator Pain Point | How This Library Solves It |
 | :--- | :--- |
 | **Vague style descriptions lead to style drift** | **Numbered Indexing**: 373 systematically categorized visual styles (dual-indexed by FA~FI categories and 001–373), eliminating guess-and-pray prompting. |
-| **Monotonous composition; hard to format complex graphics** | **170 Layout Compositions**: 24 Social Cards, 38 Infographics, 71 Comic Storyboards, 13 IP Design, 24 E-commerce ready out-of-the-box. |
+| **Monotonous composition; hard to format complex graphics** | **188 Layout Compositions**: 24 Social Cards, 38 Infographics, 71 Comic Storyboards, 13 IP Design, 24 E-commerce, 18 Logo Design ready out-of-the-box. |
 | **Chaotic color palettes lack a cohesive tonal mood** | **36 Curated Monochrome Colors**: Klein Blue, Sage Green, Hermes Orange, Payne's Grey, etc., setting pure and sophisticated tones with one click. |
 | **Text disconnects from art; awkward typography placement** | **Dual-Mode Workflow**: Seamlessly toggle between "Pure-Image Mode" (pure illustration) and "Graphic-Text Mode" (unified visual-textual composition). |
 | **Models ignore style keywords or lack style fidelity** | **Tiered Model Adaptation & Fallback**: Calibrated keyword activation for native models; automatic Reference Image Fallback (4-grid sheets) for all third-party models. |
@@ -230,7 +230,7 @@ Here is a contact sheet preview of featured hand-drawn illustration styles (FA-0
 
 ## Layout Compositions Showcase
 
-In addition to 365 illustration and realistic visual styles, this library includes **170 composition layout patterns**, covering social cards, data infographics, multi-panel storyboards, IP design, and e-commerce. Combine any style with any layout with a single command.
+In addition to 365 illustration and realistic visual styles, this library includes **188 composition layout patterns**, covering social cards, data infographics, multi-panel storyboards, IP design, and e-commerce. Combine any style with any layout with a single command.
 
 ### 1. Social Cards (21 Layouts)
 
@@ -278,7 +278,15 @@ Ideal for e-commerce single product hero shots, multi-angle views, detail closeu
 
 ---
 
-- 💡 **[👉 Enter Full Layout Visual Sheet to Browse All 170 Layouts & Prompts ↗](LAYOUTS_en.md)**
+### 6. Logo Design
+
+The Handraw Skill and local gallery provide a standalone symbol, wordmark, combination mark, and badge as `LG-001` through `LG-004`. Style and theme color are optional.
+
+[View Logo Design Layouts](LAYOUTS_en.md#logo)
+
+---
+
+- 💡 **[👉 Enter Full Layout Visual Sheet to Browse All 188 Layouts & Prompts ↗](LAYOUTS_en.md)**
 - 💻 *(For offline interactive search and category filtering, open `skills/handdraw-style-prompter/gallery/layouts.html` in your local browser)*
 
 ---

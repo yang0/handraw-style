@@ -2275,6 +2275,168 @@
     "name_en": "IP Signature Poses & Action Lines Card"
   },
   {
+    "id": "LG-001",
+    "category": "logo",
+    "name": "独立图形标志",
+    "image": "../../../images/layouts/logo/LG-001.webp",
+    "prompt_file": "layouts/LG-001.md",
+    "keywords": ["Logo", "独立图形", "无字标志", "极简", "几何", "剪影", "负形", "平涂", "Symbol Mark"],
+    "name_en": "Standalone Symbol Mark"
+  },
+  {
+    "id": "LG-002",
+    "category": "logo",
+    "name": "定制品牌字标",
+    "image": "../../../images/layouts/logo/LG-002.webp",
+    "prompt_file": "layouts/LG-002.md",
+    "keywords": ["Logo", "品牌字标", "定制字体", "极简", "平面", "字形", "字距", "Brand Wordmark"],
+    "name_en": "Custom Brand Wordmark"
+  },
+  {
+    "id": "LG-003",
+    "category": "logo",
+    "name": "图文组合标志",
+    "image": "../../../images/layouts/logo/LG-003.webp",
+    "prompt_file": "layouts/LG-003.md",
+    "keywords": ["Logo", "图文组合", "标志组合", "横排", "竖排", "平面", "平涂", "Combination Mark"],
+    "name_en": "Symbol & Wordmark Lockup"
+  },
+  {
+    "id": "LG-004",
+    "category": "logo",
+    "name": "经典徽章标志",
+    "image": "../../../images/layouts/logo/LG-004.webp",
+    "prompt_file": "layouts/LG-004.md",
+    "keywords": ["Logo", "徽章", "封闭外框", "盾形", "圆章", "复古", "线条", "Badge Mark"],
+    "name_en": "Classic Badge & Emblem"
+  },
+  {
+    "id": "LG-005",
+    "category": "logo",
+    "name": "图文共构意象字标",
+    "image": "../../../images/layouts/logo/LG-005.webp",
+    "prompt_file": "layouts/LG-005.md",
+    "keywords": ["Logo", "图文融合", "字里有图", "意象字标", "负形", "巧思", "平面", "Symbol-Integrated Wordmark"],
+    "name_en": "Symbol-Integrated Wordmark"
+  },
+  {
+    "id": "LG-006",
+    "category": "logo",
+    "name": "负空间双关图形标",
+    "image": "../../../images/layouts/logo/LG-006.webp",
+    "prompt_file": "layouts/LG-006.md",
+    "keywords": ["Logo", "负空间", "图底反转", "一形两意", "无字标志", "极简", "剪影", "Negative Space"],
+    "name_en": "Negative-Space Dual Mark"
+  },
+  {
+    "id": "LG-007",
+    "category": "logo",
+    "name": "字母花押单字标",
+    "image": "../../../images/layouts/logo/LG-007.webp",
+    "prompt_file": "layouts/LG-007.md",
+    "keywords": ["Logo", "字母花押", "单字标志", "首字母交织", "几何", "极简", "高定", "Monogram"],
+    "name_en": "Monogram & Lettermark"
+  },
+  {
+    "id": "LG-008",
+    "category": "logo",
+    "name": "极简一笔画连线标",
+    "image": "../../../images/layouts/logo/LG-008.webp",
+    "prompt_file": "layouts/LG-008.md",
+    "keywords": ["Logo", "一笔画", "连续单线", "极简", "细线", "线描", "轻奢", "Monoline"],
+    "name_en": "Monoline Continuous Mark"
+  },
+  {
+    "id": "LG-009",
+    "category": "logo",
+    "name": "现代模块几何企业标",
+    "image": "../../../images/layouts/logo/LG-009.webp",
+    "prompt_file": "layouts/LG-009.md",
+    "keywords": ["Logo", "企业标志", "现代几何", "模块化", "网格", "包豪斯", "极简", "Corporate Geometric"],
+    "name_en": "Modular Geometric Corporate Mark"
+  },
+  {
+    "id": "LG-010",
+    "category": "logo",
+    "name": "书法笔触招牌字标",
+    "image": "../../../images/layouts/logo/LG-010.webp",
+    "prompt_file": "layouts/LG-010.md",
+    "keywords": ["Logo", "书法", "毛笔", "水墨", "飞白", "商铺字标", "门头招牌", "Calligraphy"],
+    "name_en": "Calligraphic Shop Sign Wordmark"
+  },
+  {
+    "id": "LG-011",
+    "category": "logo",
+    "name": "东方篆刻印章标志",
+    "image": "../../../images/layouts/logo/LG-011.webp",
+    "prompt_file": "layouts/LG-011.md",
+    "keywords": ["Logo", "篆刻", "印章", "朱文", "白文", "国风", "木刻", "版画", "Oriental Seal"],
+    "name_en": "Oriental Seal & Chop Mark"
+  },
+  {
+    "id": "LG-012",
+    "category": "logo",
+    "name": "角色互动贴纸字标",
+    "image": "../../../images/layouts/logo/LG-012.webp",
+    "prompt_file": "layouts/LG-012.md",
+    "keywords": ["Logo", "角色互动", "贴纸", "潮玩", "波普", "卡通", "粗描边", "Mascot Sticker"],
+    "name_en": "Mascot-Integrated Sticker Mark"
+  },
+  {
+    "id": "LG-013",
+    "category": "logo",
+    "name": "轻意象留白小店字标",
+    "image": "../../../images/layouts/logo/LG-013.webp",
+    "prompt_file": "layouts/LG-013.md",
+    "keywords": ["Logo", "治愈", "轻手绘", "留白", "独立小店", "简笔", "松弛", "Indie Hand-Drawn"],
+    "name_en": "Airy Micro-Icon Indie Wordmark"
+  },
+  {
+    "id": "LG-014",
+    "category": "logo",
+    "name": "复古多层招牌徽记",
+    "image": "../../../images/layouts/logo/LG-014.webp",
+    "prompt_file": "layouts/LG-014.md",
+    "keywords": ["Logo", "复古徽记", "国潮", "老字号", "餐饮招牌", "版画", "多层徽章", "Vintage Crest"],
+    "name_en": "Vintage Layered Crest Emblem"
+  },
+  {
+    "id": "LG-015",
+    "category": "logo",
+    "name": "主理人肖像品牌标",
+    "image": "../../../images/layouts/logo/LG-015.webp",
+    "prompt_file": "layouts/LG-015.md",
+    "keywords": ["Logo", "人物肖像", "主理人", "个人品牌", "版画", "黑白块面", "丝印", "Portrait Brand"],
+    "name_en": "Founder Portrait Brand Mark"
+  },
+  {
+    "id": "LG-016",
+    "category": "logo",
+    "name": "App 圆角图标标志",
+    "image": "../../../images/layouts/logo/LG-016.webp",
+    "prompt_file": "layouts/LG-016.md",
+    "keywords": ["Logo", "App图标", "圆角矩形", "数字产品", "科技", "极简", "几何", "App Icon"],
+    "name_en": "App Icon Squircle Mark"
+  },
+  {
+    "id": "LG-017",
+    "category": "logo",
+    "name": "日式留白极简标志",
+    "image": "../../../images/layouts/logo/LG-017.webp",
+    "prompt_file": "layouts/LG-017.md",
+    "keywords": ["Logo", "日式极简", "留白", "非对称平衡", "少量色彩", "Japanese Minimalist"],
+    "name_en": "Japanese Minimalist Mark"
+  },
+  {
+    "id": "LG-018",
+    "category": "logo",
+    "name": "独立吉祥物图形标",
+    "image": "../../../images/layouts/logo/LG-018.webp",
+    "prompt_file": "layouts/LG-018.md",
+    "keywords": ["Logo", "吉祥物", "角色独标", "剪影识别", "无字标志", "Standalone Mascot"],
+    "name_en": "Standalone Mascot Mark"
+  },
+  {
     "id": "SC-001",
     "category": "social-card",
     "name": "上文下图社媒卡",

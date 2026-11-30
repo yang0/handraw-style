@@ -178,6 +178,7 @@ def update_readme_and_skill_layouts(total: int = None, counts: dict = None) -> N
     sb_count = counts.get("SB", 71) if counts else 71
     ip_count = counts.get("IP", 13) if counts else 13
     ec_count = counts.get("EC", 24) if counts else 24
+    lg_count = counts.get("LG", 0) if counts else 0
 
     readme_path = ROOT / "README.md"
     if readme_path.exists():
@@ -185,8 +186,8 @@ def update_readme_and_skill_layouts(total: int = None, counts: dict = None) -> N
         c = re.sub(r"\*\*\d+\s*种排版图型\*\*", f"**{total} 种排版图型**", c)
         c = re.sub(r"与\s*\d+\s*种排版效果大图", f"与 {total} 种排版效果大图", c)
         c = re.sub(r"全部\s*\d+\s*种排版与提示词", f"全部 {total} 种排版与提示词", c)
-        c = re.sub(r"\*\*\d+\s*种排版图型\*\*：\d+ 种社媒卡、\d+ 种数据信息图、\d+ 种漫画分镜、\d+ 种IP设计、\d+ 种电商图型",
-                   f"**{total} 种排版图型**：{sc_count} 种社媒卡、{ig_count} 种数据信息图、{sb_count} 种漫画分镜、{ip_count} 种IP设计、{ec_count} 种电商图型", c)
+        c = re.sub(r"\*\*\d+\s*种排版图型\*\*：\d+ 种社媒卡、\d+ 种数据信息图、\d+ 种漫画分镜、\d+ 种IP设计、\d+ 种电商图型(?:、\d+ 种 Logo 设计)?",
+                   f"**{total} 种排版图型**：{sc_count} 种社媒卡、{ig_count} 种数据信息图、{sb_count} 种漫画分镜、{ip_count} 种IP设计、{ec_count} 种电商图型、{lg_count} 种 Logo 设计", c)
         readme_path.write_text(c, encoding="utf-8")
 
     readme_en_path = ROOT / "README_en.md"
@@ -195,8 +196,8 @@ def update_readme_and_skill_layouts(total: int = None, counts: dict = None) -> N
         c = re.sub(r"\*\*\d+\s*composition layout patterns\*\*", f"**{total} composition layout patterns**", c)
         c = re.sub(r"and\s*\d+\s*layouts", f"and {total} layouts", c)
         c = re.sub(r"Browse All\s*\d+\s*Layouts", f"Browse All {total} Layouts", c)
-        c = re.sub(r"\*\*\d+\s*Layout Compositions\*\*:\s*\d+ Social Cards,\s*\d+ Infographics,\s*\d+ Comic Storyboards,\s*\d+ IP Design,\s*\d+ E-commerce",
-                   f"**{total} Layout Compositions**: {sc_count} Social Cards, {ig_count} Infographics, {sb_count} Comic Storyboards, {ip_count} IP Design, {ec_count} E-commerce", c)
+        c = re.sub(r"\*\*\d+\s*Layout Compositions\*\*:\s*\d+ Social Cards,\s*\d+ Infographics,\s*\d+ Comic Storyboards,\s*\d+ IP Design,\s*\d+ E-commerce(?:,\s*\d+ Logo Design)?",
+                   f"**{total} Layout Compositions**: {sc_count} Social Cards, {ig_count} Infographics, {sb_count} Comic Storyboards, {ip_count} IP Design, {ec_count} E-commerce, {lg_count} Logo Design", c)
         readme_en_path.write_text(c, encoding="utf-8")
 
     skill_paths = list(ROOT.glob("skills/*/SKILL.md")) + list(ROOT.glob(".agents/skills/*/SKILL.md")) + [ROOT / "SKILL.md"]

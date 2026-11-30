@@ -9,7 +9,14 @@ from pathlib import Path
 SKILL = Path(__file__).resolve().parents[1]
 REFERENCES = SKILL / "references"
 INDEX = REFERENCES / "layouts.json"
-VALID_CATEGORIES = {"social-card", "infographic", "comic-storyboard", "ip-character", "ecommerce"}
+CATEGORY_PREFIXES = {
+    "social-card": "SC",
+    "infographic": "IG",
+    "comic-storyboard": "SB",
+    "ip-character": "IP",
+    "ecommerce": "EC",
+    "logo": "LG",
+}
 LANGUAGE_MARKER = re.compile(r"<!--\s*(zh|en)\s*-->")
 CJK = re.compile(r"[\u3400-\u9fff]")
 
@@ -45,17 +52,10 @@ def load_layouts() -> list[dict[str, object]]:
         image = item.get("image")
         prompt_file = item.get("prompt_file")
         keywords = item.get("keywords")
-        if not re.fullmatch(r"(?:SC|IG|SB|IP|EC)-\d{3}", identifier):
+        match = re.fullmatch(r"([A-Z]{2})-\d{3}", identifier)
+        if not match or match[1] not in CATEGORY_PREFIXES.values():
             raise ValueError(f"Invalid layout ID: {identifier or item.get('id')!r}")
-        expected_prefix = (
-            "SC" if category == "social-card"
-            else "IG" if category == "infographic"
-            else "SB" if category == "comic-storyboard"
-            else "IP" if category == "ip-character"
-            else "EC" if category == "ecommerce"
-            else ""
-        )
-        if not expected_prefix or not identifier.startswith(f"{expected_prefix}-"):
+        if not isinstance(category, str) or CATEGORY_PREFIXES.get(category) != match[1]:
             raise ValueError(f"Layout {identifier} has an invalid category.")
         if identifier in seen:
             raise ValueError(f"Duplicate layout ID: {identifier}")
@@ -93,4 +93,5 @@ def resolve_layout(identifier: str) -> dict[str, object]:
     for layout in load_layouts():
         if layout["id"] == normalized:
             return layout
-    raise ValueError(f"Unknown layout ID: {identifier}. Use a listed SC-, IG-, SB-, IP-, or EC- identifier.")
+    prefixes = ", ".join(f"{prefix}-" for prefix in CATEGORY_PREFIXES.values())
+    raise ValueError(f"Unknown layout ID: {identifier}. Use a listed identifier ({prefixes}).")

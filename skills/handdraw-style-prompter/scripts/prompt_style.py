@@ -25,6 +25,7 @@ REFERENCE_ISOLATION_EN = (
 GRAPHIC_TEXT_SUFFIX = "【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】"
 REDRAW_INSTRUCTION_ZH = "【请只提取人物的五官特征和姿态，场景轮廓，在画风上严格按 选择的风格重新画，不要在原照片上加质感。】"
 REDRAW_INSTRUCTION_EN = "[Extract only the character's facial features and posture, and the scene contours. Strictly redraw from scratch according to the selected style; do not add texture or filters onto the original photo.]"
+LOGO_DESIGN_INSTRUCTION = "【高级logo设计，极具设计感】"
 
 
 def build_studio_direct_url(style: str | None = None, layout: str | None = None, color: str | None = None) -> str:
@@ -89,6 +90,9 @@ def resolve_color(query_str: str) -> dict[str, str]:
     if len(resolved) == 2:
         prompt_zh = f"主题色：主色为{resolved[0]['name_zh']}（{resolved[0]['name_en']}），点缀色为{resolved[1]['name_zh']}（{resolved[1]['name_en']}）。"
         prompt_en = f"Theme color: {resolved[0]['name_en']} as primary tone, accented with {resolved[1]['name_en']}."
+    elif len(resolved) == 3:
+        prompt_zh = f"主题色：主色为{zh_names[0]}，辅助色为{zh_names[1]}，点缀色为{zh_names[2]}。"
+        prompt_en = f"Theme colors: {en_names[0]} as the primary color, {en_names[1]} as the secondary color, and {en_names[2]} as the accent."
     else:
         prompt_zh = f"主题色：{' 搭配 '.join(zh_names)}。"
         prompt_en = f"Theme color: {' paired with '.join(en_names)}."
@@ -129,7 +133,9 @@ def resolve_style_entry(style_input: str, styles: list[dict]) -> tuple[dict, str
     return s_obj, canonical
 
 
-def recommend_combination(theme: str, user_style: str | None, user_color: str | None) -> tuple[str, str, str]:
+def recommend_combination(
+    theme: str, user_style: str | None, user_color: str | None,
+) -> tuple[str, str, str]:
     """
     Dynamic whole-library recommendation engine across all 373 styles and 36 theme colors.
     Note: In AI agent workflows (Codex, Antigravity, Claude Code), the LLM dynamically reasons
@@ -192,35 +198,30 @@ def recommend_combination(theme: str, user_style: str | None, user_color: str | 
         style_text = (s_obj["traits"] + " " + s_obj["generation_name"] + " " + s_obj.get("group", "")).lower()
         scored_colors = []
         for c in colors:
-            c_score = 0
             c_haystack = (c["name_zh"] + " " + c["name_en"] + " " + c.get("category_zh", "") + " " + c.get("quote_zh", "")).lower()
-            for ng in ngrams:
-                if ng in c_haystack:
-                    c_score += 10
-            for w in words:
-                if len(w) > 1 and w in c_haystack:
-                    c_score += 6
+            theme_score = 10 * sum(ng in c_haystack for ng in ngrams)
+            theme_score += 6 * sum(len(w) > 1 and w in c_haystack for w in words)
+            if c["name_zh"] in t or c["name_en"].lower() in t:
+                theme_score += 30
+            c_score = theme_score
             for trait_word in ["蓝", "绿", "红", "橙", "黄", "紫", "粉", "黑", "白", "灰", "金", "墨", "暖", "冷", "自然", "科技", "幽默"]:
                 if trait_word in style_text and trait_word in c_haystack:
                     c_score += 5
-            scored_colors.append((c_score, c))
+            scored_colors.append((c_score, theme_score, c))
         scored_colors.sort(key=lambda x: x[0], reverse=True)
-        primary = scored_colors[0][1] if (scored_colors and scored_colors[0][0] > 0) else (colors[sum(ord(c) for c in t) % len(colors)] if colors else {"id": "C-01", "name_zh": "克莱因蓝"})
-
-        accent = None
-        for sc, c in scored_colors[1:]:
-            if c.get("category") != primary.get("category"):
-                accent = c
+        best_score = scored_colors[0][0] if scored_colors else 0
+        primary = scored_colors[0][2] if best_score > 0 else (colors[sum(ord(c) for c in t) % len(colors)] if colors else {"id": "C-01", "name_zh": "克莱因蓝"})
+        palette = [primary]
+        categories = {primary.get("category")}
+        for score, theme_score, candidate in scored_colors[1:]:
+            if len(palette) == 3 or score < max(1, best_score / 2):
                 break
-        if not accent and colors:
-            accent = colors[(colors.index(primary) + 7) % len(colors)]
-
-        if accent and accent["id"] != primary["id"]:
-            final_color = f"{primary['id']} + {accent['id']}"
-            color_desc = f"{primary['name_zh']} ({primary['id']}) + {accent['name_zh']} ({accent['id']})"
-        else:
-            final_color = primary["id"]
-            color_desc = f"{primary['name_zh']} ({primary['id']})"
+            category = candidate.get("category")
+            if theme_score and category not in categories:
+                palette.append(candidate)
+                categories.add(category)
+        final_color = " + ".join(color["id"] for color in palette)
+        color_desc = " + ".join(f"{color['name_zh']} ({color['id']})" for color in palette)
 
     s_name = s_obj.get("generation_name", "")
     s_ref = s_obj.get("reference", "")
@@ -259,6 +260,12 @@ def main() -> None:
     if not args.theme:
         args.theme = "【请在此输入画面主题，或在生图模型中垫入你的照片】" if args.language != "en" else "[Enter theme here, or attach your photo in the image AI]"
 
+    try:
+        layout = resolve_layout(args.layout) if args.layout else None
+    except ValueError as exc:
+        raise SystemExit(str(exc)) from exc
+    is_ecommerce = layout is not None and layout["category"] == "ecommerce"
+
     recommendation_banner = None
     if args.auto:
         rec_s, rec_c, rationale = recommend_combination(args.theme, args.style, args.color)
@@ -285,11 +292,7 @@ def main() -> None:
             raise SystemExit(str(exc)) from exc
     extra_zh = "；".join(filter(None, [f"画幅：{args.ratio}" if args.ratio else "", f"主体限制：{args.subject}" if args.subject else "", f"文字要求：{args.text}" if args.text else ""]))
     extra_en = "; ".join(filter(None, [f"aspect ratio: {args.ratio}" if args.ratio else "", f"subject constraints: {args.subject}" if args.subject else "", f"text requirement: {args.text}" if args.text else ""]))
-    if args.layout:
-        try:
-            layout = resolve_layout(args.layout)
-        except ValueError as exc:
-            raise SystemExit(str(exc)) from exc
+    if layout:
         language = detect_language(args.theme) if args.language == "auto" else args.language
         layout_prompt = layout["prompts"][language]
         if language == "zh":
@@ -305,12 +308,14 @@ def main() -> None:
                 f"Theme: {args.theme}.",
                 f"Layout instructions: {layout_prompt}",
             ]
-        is_ecommerce = layout.get("category") == "ecommerce" or layout["id"].startswith("EC-")
+        is_logo = layout["category"] == "logo"
+        use_graphic_text = not (is_logo or is_ecommerce)
+        include_style = selected and number and (not is_ecommerce or args.style)
         if color_info:
             color_prompt = color_info["prompt_zh"] if language == "zh" else color_info["prompt_en"]
             parts.insert(1, color_prompt)
         # For e-commerce layouts, do not stitch style by default; only include if user explicitly passed --style
-        if selected and number and (not is_ecommerce or args.style):
+        if include_style:
             decision = resolve(args.model, number)
             traits = decision["prompt_traits"]
             if language == "zh":
@@ -329,26 +334,28 @@ def main() -> None:
         if language == "zh":
             if extra_zh:
                 parts.append(f"；{extra_zh}")
-            if not is_ecommerce:
-                parts.append(GRAPHIC_TEXT_SUFFIX)
         else:
             if extra_en:
                 parts.append(f"{extra_en}.")
-            if not is_ecommerce:
-                parts.append(GRAPHIC_TEXT_SUFFIX)
+        if is_logo:
+            parts.append(LOGO_DESIGN_INSTRUCTION)
+        if use_graphic_text:
+            parts.append(GRAPHIC_TEXT_SUFFIX)
         if recommendation_banner:
             print(f"💡 推荐理由：{recommendation_banner}")
         print(f"Selected layout: {layout['id']} · {layout['name']}")
         if color_info:
             c_label = f"{color_info['id']} · " if color_info.get("id") else ""
             print(f"Selected color: {c_label}{color_info['name_zh']} ({color_info['name_en']})")
-        if selected and number and (not is_ecommerce or args.style):
+        if include_style:
             print(f"Selected style: #{number} · {selected['generation_name']}")
         print("\nPrompt:")
         print("".join(parts) if language == "zh" else " ".join(parts))
-        if not is_ecommerce:
+        if is_logo:
+            print("\n当前模式：纯图模式（Logo 设计）。" if language == "zh" else "\nCurrent mode: pure-image (Logo design).")
+        elif use_graphic_text:
             print("\n已自动使用图文模式。" if language == "zh" else "\nThe selected layout automatically uses graphic-text mode.")
-        print("\n" + format_action_hint(language, style=number if (selected and number and (not is_ecommerce or args.style)) else None, layout=layout["id"], color=color_info.get("id") if color_info else None))
+        print("\n" + format_action_hint(language, style=number if include_style else None, layout=layout["id"], color=color_info.get("id") if color_info else None))
         return
 
     graphic_text_suffix = GRAPHIC_TEXT_SUFFIX if args.mode == "graphic-text" else ""

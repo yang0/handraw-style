@@ -36,8 +36,8 @@ Before parsing a creative request, preserve the user's original creative message
 > - **激发全库多样性**：同一个主题在不同设计视角下具备多维的美学可能性（如“菜园”既可以是水墨写意、也可以是田园木刻版画、粗粒油画棒、或包豪斯几何构成）。每次推荐都应根据具体切入点构思，充分展现全库 373 种画风与 36 种色彩的丰富生命力。
 > - **美学理由具象化**：AI 给出的美学推荐理由必须紧扣当前主题的视觉隐喻和画面构图，说明为什么该画风的笔触/质感与该色彩的情绪能完美传达这一主题，杜绝套话。
 
-1. **风格与主题色均未指定**：根据用户输入的主题语义、情感基调、受众与使用场景，由 AI 实时动态从 365 种视觉风格与 36 种经典单色库中推荐 1 组契合度最高的【风格编号 (#001–#373) + 主题色编号 (C-01–C-36)】组合。主题色数量不设死限，依据画面层次灵活决定单色统领、双色搭配（主色+点缀色）或三色调和，简述 1 句具象化美学推荐理由，并直接输出完整生图提示词（或执行出图）。
-2. **仅指定风格，未指定主题色**：严格保留用户指定的风格，根据该风格与画面主题，由 AI 实时动态推荐最协调的【主题色 (C-01–C-36)】搭配（可为单色或多色组合）。
+1. **风格与主题色均未指定**：根据主题、使用场景和所选图型，从全库推荐 1 款画风与 1–3 个主题色，组成一套方案。单色对应主色，双色区分主色和点缀色，三色区分主色、辅助色和点缀色。简述 1 句具体理由，并将推荐的画风和配色写入最终提示词。
+2. **仅指定风格，未指定主题色**：保留用户选择的画风，根据画风、图型和主题推荐 1–3 个主题色，并写入最终提示词。
 3. **仅指定主题色，未指定风格**：严格保留用户指定的主题色，根据色彩调性与画面主题，由 AI 实时动态推荐 1 款最契合的【视觉风格 (#001–#373)】搭配。
 4. **两者皆指定**：完全遵照用户指定的内容输出。
 
@@ -50,7 +50,7 @@ Use the same capability decision for prompt-only and explicit image-generation r
 - If name plus traits is not strongly activated, also require the configured reference asset. For explicit generation, pass it through `referenced_image_paths`. In `pure-image` prompt-only output, write the local asset path and reference-isolation instruction inside both prompts for the user to upload manually ("Use the attached image only as a style reference. The user's written theme is the sole source for the image content."). In `graphic-text` prompt-only output, do not place a path, upload instruction, or isolation block inside either copyable prompt; show the resolved reference image to the user outside the prompts instead. Assets live under the installed package root in categorized folders: for example, FF-001 uses `images/individual/FF/FF-001_grid.webp`, single-image styles use `images/individual/{category}/{number}.webp`.
 - If no positive core trait exists and name is not strongly activated, use the author/style name, theme, and reference image.
 - Use `python scripts/resolve_reference.py --model <model> --style <number>` when a deterministic decision check is useful. The script prints JSON and never guesses an unknown model's capability.
-- When a reference image or photo is attached, inject the following reference-isolation block into the prompt:
+- When a reference image or photo is attached, inject the following reference-isolation block into the prompt. Do not inject it into a `graphic-text` copyable prompt; the actual image-generation prompt still receives it together with the attached asset.
 
   Chinese: `所附图片仅用于参考画风。只提取参考图的风格特征，例如线条、笔触、媒介、材质、色彩倾向和整体视觉语言；不要使用、复制或延续参考图中的任何主体、人物、动物、服装、道具、动作、姿态、场景、背景、构图、布局、文字或故事。最终画面内容完全以用户提供的主题为准。`
 
@@ -66,8 +66,8 @@ Use the same capability decision for prompt-only and explicit image-generation r
 On the first turn in the current Codex task/thread where this Skill is invoked, perform both initialization actions before handling the user's request. This applies to **任何首次请求**, including opening the gallery, browsing the index, requesting prompts, or requesting image generation:
 
 1. If this task has not already displayed the gallery, dynamically resolve the absolute `file://` URI to `gallery/index.html` based on this Skill's directory in the current environment, and call `mcp__codex_app__open_in_codex` in a browser tab with `target.type="browser"` and that URL. Never open `gallery/index.html` as `target.type="file"`, in an editor, or as a file preview.
-2. Include the exact standalone status line `当前处于纯图模式，可切换为图文模式。` in the same final reply, even when the request produces no prompt.
-3. Continue with the user's request after the browser call; opening the gallery must not block prompt generation or an explicitly requested image-generation follow-up. If the same first reply would also add the pure-image mode note, show this status line only once.
+2. In the user-facing reply, state the effective current mode and how to switch it. Use `当前模式：纯图模式。回复“切换为图文模式”即可切换。` for pure-image mode, or `当前模式：图文模式。回复“切换为纯图模式”即可切换。` for graphic-text mode. Keep this status outside copyable prompts; do not assume the mode is pure-image.
+3. Continue with the user's request after the browser call; opening the gallery must not block prompt generation or an explicitly requested image-generation follow-up. Show the current-mode status once per reply, outside the prompt.
 4. Do not repeat the browser call or this first-session status notice on later turns in the same task/thread. Use the conversation context (not a persistent state file) to determine whether initialization already happened.
 5. If the browser call is unavailable or fails, provide the dynamically resolved local file URI fallback link, then continue normally.
 
@@ -75,17 +75,18 @@ This initialization applies only when this Skill is invoked for the first time i
 
 ## Inputs
 
-For style-only work, if the style number (`001`–`373`) is omitted, automatically recommend an optimal style and theme color combination based on theme semantics. For layout work, require a layout ID (`SC-001` or `IG-001`); if style and/or theme color are omitted, automatically recommend harmonious ones. Accept optional theme color (`C-01`–`C-36` or color name), aspect ratio, subject constraints, text requirements, and a mode. When the user requests a prompt (e.g. specifying a style and/or layout) without providing a theme, do NOT pause or halt to ask for a theme—immediately output the complete prompt with a clear placeholder (such as `【请在此输入画面主题，或在生图模型中垫入你的照片】` / `[Enter theme here, or attach your photo in the image AI]`). If a supplied number, layout ID, or color ID is invalid, ask the user to choose a valid indexed value; do not invent one. Do not add an aspect ratio when none was supplied.
+For style-only work, if the style number (`001`–`373`) is omitted, automatically recommend an optimal style and theme color combination based on theme semantics. For layout work, require a layout ID (for example, `SC-001`, `IG-001`, or `LG-003`); if style and/or theme color are omitted, automatically recommend harmonious ones. Accept optional theme color (`C-01`–`C-36` or color name), aspect ratio, subject constraints, text requirements, and a mode. When the user requests a prompt (e.g. specifying a style and/or layout) without providing a theme, do NOT pause or halt to ask for a theme—immediately output the complete prompt with a clear placeholder (such as `【请在此输入画面主题，或在生图模型中垫入你的照片】` / `[Enter theme here, or attach your photo in the image AI]`). If a supplied number, layout ID, or color ID is invalid, ask the user to choose a valid indexed value; do not invent one. Do not add an aspect ratio when none was supplied.
 
 Users can browse `gallery/index.html` for numbered style contact sheets, `gallery/layouts.html` for layout thumbnails, and `gallery/colors.html` for classic monochrome theme colors. Style metadata is `references/styles.json`. Layout metadata is `references/layouts.json`. Monochrome color metadata is `references/colors.json`.
 
 ## Layout workflows
 
 - A layout ID selects composition and text structure, not illustration style. Layout prompt templates are located in the layouts directory (e.g. `layouts/SC-001.md`) and indexed in `references/layouts.json`. Use the corresponding template verbatim in the selected output language, then append the user's theme as the only source of subject matter and copy.
+- 选择任意 Logo 图型（`LG-*`）时，在中文和英文的最终生图提示词中各原样拼接一次 `【高级logo设计，极具设计感】`，不翻译。这句话是设计要求，不是画面文案。
 - **排版图型的两大架构分类 (Dual Architecture of Layout Patterns)**：
-  本库全部 170 种排版图型在底层设计与执行机制上明确划分为两大类：
+  本库全部 188 种排版图型在底层设计与执行机制上明确划分为两大类：
   1. **确定性静态排版（纯文本直接拼接型 · Static Templates）**：
-     - 包括绝大多数常规图型（如 `SC-001`~`SC-023` 社媒卡、`IG-001`~`IG-035` 信息图、`SB-001`~`SB-071` 漫画分镜、`IP-001`~`IP-013` IP设计、`EC-001`~`EC-024` 电商）。
+     - 包括社媒卡、信息图、漫画分镜、IP 设计、电商和 Logo 设计等图型。
      - 构图拓扑关系单一固定，生图模型能直白无误地理解。处理方式为拿来即用，直接提取其 prompt 模板并拼接指定画风与主题输出。
   2. **高维动态解析型排版（Skill 级动态解析决策型 · Generative Frameworks）**：
      - 代表图型为 `SC-021`（自适应双拼照片转译社媒卡）。
@@ -109,7 +110,7 @@ Users can browse `gallery/index.html` for numbered style contact sheets, `galler
     （英文对应：`[Extract only the character's facial features and posture, and the scene contours. Strictly redraw from scratch according to the selected style; do not add texture or filters onto the original photo.]`）
     AI 助手提取参考图的核心特征（人物外貌特征、姿态、服装轮廓、场景概貌）作为主题描述，并无条件附带上述固定指令，强制生图模型在手绘维度从零重新绘制，彻底杜绝写实滤镜与照片微表面保留。
   - 核心原则在于：最终的像素级视觉绘制与画风转译始终由生图模型（如 GPT Image、Midjourney、Flux 等）原生完成。
-- When a layout ID is selected, automatically use graphic-text mode even if the user did not name a mode (except for E-commerce layouts `EC-*`: e-commerce layouts do not append the generic graphic-text suffix, and do not stitch a visual style unless explicitly requested by the user). For standard layouts, the layout prompt and the fixed graphic-text suffix are additive (stacked): append the fixed generic graphic-text suffix verbatim at the end of the prompt to combine concrete layout rules with graphic-text semantic guidance. In layout requests, never append the pure-image mode notice `当前处于纯图模式，可切换为图文模式。`, and never include reference-image file paths or upload instructions inside the copyable prompt.
+- Apply the required Logo mode from [Prompt modes](#prompt-modes) to `LG-*`. All other layout requests automatically use `graphic-text` mode; e-commerce layouts (`EC-*`) continue to follow their own template instructions. State the effective mode in the user-facing status line. Never include reference-image file paths or upload instructions inside a layout prompt. Keep each Logo template's text rules, including allowed brand names and no-text requirements in templates such as `LG-001` and `LG-006`.
 - If the user also supplies a style number, combine the selected style's author/style label, permitted positive traits, and reference-image policy with the layout prompt (for e-commerce layouts, only stitch style if the user explicitly specified a style number). A style reference image may influence only rendering style; it must not override the selected layout, text structure, or theme.
 - Return a single complete layout-combination prompt in the language of the user's theme. Chinese characters select Chinese; otherwise use English. Treat mixed input as Chinese. Existing style-only requests retain their normal bilingual output.
 - The layout gallery is browse-only: it has no prompt input form. It shows a numbered thumbnail, opens a large preview on click, and copies the canonical Chinese layout prompt on request.
@@ -119,8 +120,8 @@ Users can browse `gallery/index.html` for numbered style contact sheets, `galler
 On the first turn in the current Codex task/thread where this Skill is invoked, perform both initialization actions before handling the user's request. This applies to **任何首次请求**, including opening the gallery, browsing the index, requesting prompts, or requesting image generation:
 
 1. If this task has not already displayed the gallery, dynamically resolve the absolute `file://` URI to `gallery/index.html` based on this Skill's directory in the current environment, and call `mcp__codex_app__open_in_codex` in a browser tab with `target.type="browser"` and that URL. Never open `gallery/index.html` as `target.type="file"`, in an editor, or as a file preview.
-2. Include the exact standalone status line `当前处于纯图模式，可切换为图文模式。` in the same final reply, even when the request produces no prompt.
-3. Continue with the user's request after the browser call; opening the gallery must not block prompt generation or an explicitly requested image-generation follow-up. If the same first reply would also add the pure-image mode note, show this status line only once.
+2. In the user-facing reply, use the mode status line defined in [Prompt modes](#prompt-modes). Keep this status outside copyable prompts; do not assume the mode is pure-image.
+3. Continue with the user's request after the browser call; opening the gallery must not block prompt generation or an explicitly requested image-generation follow-up. Show the current-mode status once per reply, outside the prompt.
 4. Do not repeat the browser call or this first-session status notice on later turns in the same task/thread. Use the conversation context (not a persistent state file) to determine whether initialization already happened.
 5. If the browser call is unavailable or fails, provide the dynamically resolved local `file://` fallback link, then continue normally.
 
@@ -128,10 +129,11 @@ This initialization applies only when this Skill is invoked for the first time i
 
 ## Prompt modes
 
-Default to `pure-image`. Accept `纯图模式` / `图文模式` in conversation and `--mode pure-image|graphic-text` in the CLI.
+Default to `pure-image`. Accept `纯图模式` / `图文模式` in conversation and `--mode pure-image|graphic-text` in the CLI. Layout requests other than Logo design use `graphic-text` by default, including `EC-*` (which still follows its own template instructions). For those layouts, a mode instruction in the current request overrides the request-type default, which otherwise overrides the mode left active by an earlier turn. For non-layout, non-logo requests, honor the current conversation mode. Include the effective mode's status line outside the copyable prompt in every user-facing skill reply, including replies that produce no prompt.
 
-- `pure-image`: preserve the current prompt workflow. After the normal reply, add the small note `当前处于纯图模式，可切换为图文模式。`.
-- `graphic-text`: preserve the user's theme exactly after `主题：` / `Theme:`. Do not expand, paraphrase, interpret, or add scene elements, characters, actions, metaphors, emotional explanations, or theme commentary. Append the following text verbatim to the end of both the Chinese and English prompts. Do not translate, trim, normalize, rewrite, label, or reorder any character in it. The exact final prompt, including this suffix, is sent unchanged to the image AI when generation is requested. When a reference asset is required, show the resolved reference image to the user outside the prompts; do not expose its local path, upload instruction, or reference-isolation block in either prompt (Do not inject it into a `graphic-text` copyable prompt).
+- **Logo design:** Force `pure-image` for the current request whenever the requested deliverable is a Logo or an `LG-*` layout is selected, even when the current request explicitly asks for `graphic-text`. Keep the conversation's mode for subsequent non-Logo requests. When using the CLI without an `LG-*` layout for a Logo request, pass `--mode pure-image`. Include `【高级logo设计，极具设计感】` once in each final prompt and omit the fixed graphic-text suffix. Keep the user's brand name or requested wording subject to the selected template's text rules. Use `当前模式：纯图模式（Logo 设计）。` as the status line.
+- `pure-image`: preserve the current prompt workflow. After the normal reply, add the current-mode status line: `当前模式：纯图模式。回复“切换为图文模式”即可切换。`.
+- `graphic-text`: preserve the user's theme exactly after `主题：` / `Theme:`. Do not expand, paraphrase, interpret, or add scene elements, characters, actions, metaphors, emotional explanations, or theme commentary. For non-logo standard layouts, append the following text verbatim to the end of both the Chinese and English prompts. Do not translate, trim, normalize, rewrite, label, or reorder any character in it. The exact final prompt, including this suffix, is sent unchanged to the image AI when generation is requested. When a reference asset is required, show the resolved reference image to the user outside the prompts; do not expose its local path, upload instruction, or reference-isolation block in either prompt. Use `当前模式：图文模式。回复“切换为纯图模式”即可切换。` as the status line.
 
   `【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】`
 

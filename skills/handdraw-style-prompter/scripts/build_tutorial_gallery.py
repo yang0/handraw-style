@@ -1074,6 +1074,7 @@ const I18N = {{
     filterComicStoryboard: "漫画分镜 (SB)",
     filterIpCharacter: "IP设计 (IP)",
     filterEcommerce: "电商 (EC)",
+    filterLogo: "Logo 设计 (LG)",
     filterBlue: "经典蓝系",
     filterGreen: "清新绿系",
     filterRed: "古典红绿",
@@ -1230,6 +1231,7 @@ const I18N = {{
     filterComicStoryboard: "Comic Storyboards (SB)",
     filterIpCharacter: "IP Design (IP)",
     filterEcommerce: "E-commerce (EC)",
+    filterLogo: "Logo Design (LG)",
     filterBlue: "Classic Blue",
     filterGreen: "Fresh Green",
     filterRed: "Classic Red & Vintage",
@@ -1704,6 +1706,7 @@ function renderLayoutFilters() {{
   const sbCount = LAYOUTS_DATA.filter(x => x.cat === 'comic-storyboard').length;
   const ipCount = LAYOUTS_DATA.filter(x => x.cat === 'ip-character').length;
   const ecCount = LAYOUTS_DATA.filter(x => x.cat === 'ecommerce').length;
+  const logoCount = LAYOUTS_DATA.filter(x => x.cat === 'logo').length;
   pickerFilters.innerHTML = `
     <button type="button" class="modal-filter-btn is-active" data-filter="all">${{t.filterAll}} (${{LAYOUTS_DATA.length}})</button>
     <button type="button" class="modal-filter-btn" data-filter="social-card">${{t.filterSocialCard}} (${{scCount}})</button>
@@ -1711,6 +1714,7 @@ function renderLayoutFilters() {{
     <button type="button" class="modal-filter-btn" data-filter="comic-storyboard">${{t.filterComicStoryboard}} (${{sbCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="ip-character">${{t.filterIpCharacter}} (${{ipCount}})</button>
     <button type="button" class="modal-filter-btn" data-filter="ecommerce">${{t.filterEcommerce}} (${{ecCount}})</button>
+    <button type="button" class="modal-filter-btn" data-filter="logo">${{t.filterLogo}} (${{logoCount}})</button>
   `;
   attachFilterEvents();
 }}
