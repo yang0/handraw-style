@@ -839,6 +839,42 @@
         "FI-035": {
           "name_activation": "weak",
           "traits_activation": "strong"
+        },
+        "FC-034": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FI-036": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FI-037": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FH-045": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FB-067": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FH-046": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FH-047": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FE-069": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FB-068": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
         }
       }
     }

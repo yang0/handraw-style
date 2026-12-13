@@ -742,6 +742,20 @@
     "traits": "参考绘本作者Aiko Fukawa"
   },
   {
+    "number": "FB-067",
+    "group": "FB 经典绘本叙事 / Picture Book & Watercolor",
+    "reference": "梦幻繁花艺术插画风",
+    "generation_name": "Dreamy Romantic Botanical Portrait Illustration",
+    "traits": "现代浪漫主义梦幻植物插画，融合装饰性植物艺术、超现实童话与细腻水粉、彩色铅笔般的手绘表现。人物比例优雅修长，肌肤柔润如瓷、象牙白与蜜桃粉细腻渐变，波浪头发以流动轮廓与细密方向性笔触表现，巨型花朵、宽叶、纤细枝条与人物动物紧密交叠形成满版装饰构图，晴空蓝、翡翠绿、象牙白、蜜桃粉、珊瑚红配色，平滑肌肤与细密花瓣毛发形成材质反差。"
+  },
+  {
+    "number": "FB-068",
+    "group": "FB 经典绘本叙事 / Picture Book & Watercolor",
+    "reference": "欧洲民间雕塑绘画风",
+    "generation_name": "European Folk Sculptural Tempera Painting",
+    "traits": "欧洲民间艺术与当代独立手绘动画美学融合，采用哑光蛋彩、水粉与细腻油彩混合绘画质感，具有雕塑式人物造型与诗意超现实主义气息。人物采用大胆几何化体块、圆弧形身体轮廓、宽大斗篷与简洁雕塑式五官；服装大面积色块配细密手绘圆点、菱形格纹与植物纹样；深青蓝、墨绿、青黑冷色湿地环境配局部朱红服饰与暖橙光源，质朴诗意富有民间寓言感。"
+  },
+  {
     "number": "FC-001",
     "group": "FC 现代平面艺术 / Modern Graphic & Pop",
     "reference": "Jon Burgerman",
@@ -971,6 +985,13 @@
     "reference": "波普艺术 / Pop Art",
     "generation_name": "Pop Art",
     "traits": ""
+  },
+  {
+    "number": "FC-034",
+    "group": "FC 现代平面艺术 / Modern Graphic & Pop",
+    "reference": "现代艺术水粉插画风",
+    "generation_name": "Modern European Gouache & Colored Pencil Illustration",
+    "traits": "现代欧洲独立艺术插画，平面设计感强烈的手绘水粉与彩色铅笔混合媒介，鲜明纯净的色彩，大胆而克制的互补色搭配，大面积几何化色块，不规则的手工绘画边缘，轻微干笔纹理与细密铅笔排线。人物五官夸张但非幼态，纤细四肢与宽松大廓形服装形成比例反差。自然白背景，非对称平衡构图，强调剪影、形状节奏与负空间，弱化立体光影。"
   },
   {
     "number": "FD-001",
@@ -1743,6 +1764,13 @@
     "traits": ""
   },
   {
+    "number": "FE-069",
+    "group": "FE 新国风与传统工艺 / Chinese Traditional & Folk Craft",
+    "reference": "东方清透三维艺术动画风",
+    "generation_name": "Ethereal Oriental Stylized 3D Art Animation",
+    "traits": "东方清透风格化三维艺术动画，融合中国古典雕塑、东方水墨意境及极简服装设计。修长非写实头身比例、简洁立体五官、哑光肌肤、平视正脸与克制神态。交领、宽袖、长袍、披肩构成明确几何剪影，柔软丝绸与半透明薄纱自然垂坠；高明度低饱和的月白、雾蓝、青绿与淡朱砂、灰紫配色，极简浅灰蓝背景与柔和漫射光、轻微地面反射。"
+  },
+  {
     "number": "FF-001",
     "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
     "reference": "OscarAI",
@@ -2359,6 +2387,27 @@
     "traits": ""
   },
   {
+    "number": "FH-045",
+    "group": "FH 先锋实验与综合媒介 / Mixed Media & Impasto Arts",
+    "reference": "先锋图形艺术动画风",
+    "generation_name": "Avant-Garde Graphic Silhouette 2D Animation",
+    "traits": "先锋欧美独立二维动画，强调大胆几何剪影、极端身体比例、弧形轮廓和鲜明平面构成。深靛蓝、午夜黑、珊瑚红、橙黄高对比配色，大面积色块结合局部蓝紫渐变，保留局部干笔刷痕和粗细有别的绘画纹理，以形状、疏密、纵横节奏与负空间制造戏剧性，夸张透视与富有情绪的眼睛。"
+  },
+  {
+    "number": "FH-046",
+    "group": "FH 先锋实验与综合媒介 / Mixed Media & Impasto Arts",
+    "reference": "暗夜荧光森林手绘幻想风",
+    "generation_name": "Nocturnal Aurora Bioluminescent Forest 2D Fantasy",
+    "traits": "暗夜荧光森林幻想艺术，精品独立二维手绘动画电影背景，融合数字水粉、表现性绘画与梦境生态艺术。以深靛蓝、午夜蓝、电光青、冷紫色与孔雀绿为主，远处森林间出现极光般流动的青绿色光带，与近处深黑树木剪影形成反差，巨大树干与垂落植物建立前景框架，中景清晰动物剪影，细腻手绘纹理、平面化色块与丰富空间纵深。"
+  },
+  {
+    "number": "FH-047",
+    "group": "FH 先锋实验与综合媒介 / Mixed Media & Impasto Arts",
+    "reference": "复古欧洲雕塑感手绘动画风",
+    "generation_name": "Vintage European Sculptural Tempera Animation",
+    "traits": "复古欧洲独立艺术动画，融合民间人物绘画、几何化雕塑造型与细腻蛋彩、水粉般的手绘质感。人物采用艺术化比例、大面积概括性发型、半睁杏仁眼、红润鼻尖与脸颊、细小雀斑及克制疏离神情；服装采用大胆体块、手绘几何纹样及方向性纤维笔触；大面积低饱和单色背景，正面半身肖像，橄榄绿、墨黑、象牙白与深朱红古典克制配色。"
+  },
+  {
     "number": "FI-001",
     "group": "FI 写实摄影与视觉大片 / Realistic, Photography & Cinematic Styles",
     "reference": "Apple / 苹果",
@@ -2602,5 +2651,19 @@
     "reference": "次世代开放世界实机美学",
     "generation_name": "Next-Gen Open-World In-Engine Aesthetic",
     "traits": "次世代开放世界实机美学（RAGE引擎升级版 / UE5 Lumen + Nanite 级别的半写实渲染）。高密度的生活化环境叙事，极具呼吸感的抓拍构图。 整体追求一种高度自然、真实、丰富且具有生活气息的次世代游戏视觉质感。画面既具有顶级3A游戏的精细度，又保留真实世界摄影的自然光线、空间氛围。 高饱和撞色设计。"
+  },
+  {
+    "number": "FI-036",
+    "group": "FI 写实摄影与视觉大片 / Realistic, Photography & Cinematic Styles",
+    "reference": "超现实自然主义电影摄影风",
+    "generation_name": "Surreal Naturalist 35mm Cinema Photography",
+    "traits": "超现实自然主义电影摄影，以真实皮肤、动物毛发、织物、环境光和物理空间表现不可能的奇幻事物。利用人与巨型生物的尺度反差创造奇观，不依赖魔法光效。人物自然松弛，明亮户外日光、柔和侧光、轻微胶片质感，35mm电影镜头，平视近景，巨型主体局部出框。"
+  },
+  {
+    "number": "FI-037",
+    "group": "FI 写实摄影与视觉大片 / Realistic, Photography & Cinematic Styles",
+    "reference": "有机生物发光奇幻电影风",
+    "generation_name": "Organic Bioluminescent Fantasy Cinema",
+    "traits": "电影级有机生物幻想美学，融合真实自然生态、幻想生物设计与微距电影摄影。生物拥有可信的有机结构，柔软羽毛、半透明花瓣、植物纤维与细密绒毛；微小生物光自然分布在组织内部，透过材质并照亮附近环境。深青绿色背景、珍珠白与琥珀金主体、局部珊瑚橙，湿润苔藓、水面反射与克制景深。"
   }
 ]
