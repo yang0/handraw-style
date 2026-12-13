@@ -14,7 +14,7 @@ from layout_library import load_layouts
 from style_asset_paths import bucket_name, grid_path, single_path
 
 SKILL = Path(__file__).resolve().parents[1]
-GRAPHIC_TEXT_SUFFIX = "【如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】"
+GRAPHIC_TEXT_SUFFIX = "【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】"
 
 
 def fail(message: str) -> None:
@@ -265,11 +265,15 @@ def main() -> None:
         if token not in skill_text:
             fail(f"graphic-text prompt contract is missing {token}")
     root_skill_text = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-    for token in ["Session initialization", "任何首次请求", "mcp__codex_app__open_in_codex", "target.type=\"browser\"", "dynamically resolve", "Never open `gallery/index.html` as `target.type=\"file\"`", "当前处于纯图模式，可切换为图文模式。", "Do not repeat the browser call or this first-session status notice", "fallback link"]:
+    for token in ["Session initialization", "任何首次请求", "mcp__codex_app__open_in_codex", "target.type=\"browser\"", "dynamically resolve", "Never open `gallery/index.html` as `target.type=\"file\"`", "Do not repeat the browser call or this first-session status notice", "fallback link"]:
         if token not in skill_text:
             fail(f"session initialization contract in nested SKILL.md is missing {token}")
         if token not in root_skill_text:
             fail(f"session initialization contract in root SKILL.md is missing {token}")
+    if "当前模式：纯图模式。回复“切换为图文模式”即可切换。" not in skill_text:
+        fail("session initialization contract in nested SKILL.md is missing pure-image mode status")
+    if "当前处于纯图模式，可切换为图文模式。" not in root_skill_text:
+        fail("session initialization contract in root SKILL.md is missing pure-image mode status")
     for token in ['id="preview"', 'class="style-card"', 'dialog.showModal()', 'event.target===dialog']:
         if token not in gallery:
             fail(f"gallery preview interaction is missing {token}")
@@ -386,6 +390,38 @@ def main() -> None:
     )
     if invalid_layout.returncode == 0 or "Unknown layout ID" not in (invalid_layout.stderr + invalid_layout.stdout):
         fail("unknown layout ID does not fail clearly")
+    logos = [layout for layout in layouts if layout["category"] == "logo"]
+    expected_logo_ids = [f"LG-{idx:03}" for idx in range(1, 25)]
+    if [layout["id"] for layout in logos] != expected_logo_ids:
+        fail(f"logo index must contain LG-001 through {expected_logo_ids[-1]} in order")
+    if f'Logo 设计 <span>{len(logos)}</span>' not in layout_gallery:
+        fail("logo gallery filter or count is missing")
+    if 'href="layouts.html?cat=logo"' in gallery:
+        fail("Logo design belongs in the layout gallery category navigation")
+    prompt_command = python + [str(SKILL / "scripts" / "prompt_style.py")]
+    for logo in logos:
+        identifier = logo["id"]
+        result = subprocess.run(
+            prompt_command + ["--layout", identifier, "--theme", "独立书店「折页岛」", "--style", "FA-018", "--color", "C-03"],
+            capture_output=True, text=True, encoding="utf-8", check=True,
+        ).stdout
+        if logo["prompts"]["zh"] not in result or "独立书店「折页岛」" not in result or f"图型：{logo['name']}。" not in result:
+            fail(f"{identifier} is missing its canonical name, template, or theme")
+        if GRAPHIC_TEXT_SUFFIX in result or result.count("【高级logo设计，极具设计感】") != 1:
+            fail(f"{identifier} must use the Logo instruction once and omit the graphic-text suffix by default")
+    wordmark = subprocess.run(
+        prompt_command + ["--layout", "lg-002", "--theme", "An independent bookshop named Fold & Page", "--style", "FA-018", "--color", "C-03"],
+        capture_output=True, text=True, encoding="utf-8", check=True,
+    ).stdout
+    for term in ("Custom Brand Wordmark", "Fold & Page", "Selected style", "Selected color"):
+        if term not in wordmark:
+            fail(f"LG-002 wordmark lost the brand name, template, style, or color: {term}")
+    invalid_logo = subprocess.run(
+        prompt_command + ["--layout", "LG-999", "--theme", "Bookshop"],
+        capture_output=True, text=True, encoding="utf-8",
+    )
+    if invalid_logo.returncode == 0 or "Unknown layout ID: LG-999" not in invalid_logo.stderr:
+        fail("unknown logo layout ID does not fail clearly")
     missing_selection = subprocess.run(
         python + [str(SKILL / "scripts" / "prompt_style.py"), "--theme", "x"],
         capture_output=True, text=True, encoding="utf-8",

@@ -20,7 +20,7 @@
 
 > **Struggling to describe art styles? Trouble structuring visual layouts? Simply pick an index number to generate highly recognizable AI image prompts.**
 
-This repository curates **365 distinct hand-drawn and realistic visual styles** (supporting both `FA`~`FI` category IDs and legacy `001`–`381`), **170 composition layout patterns** (`SC-*` Social Cards, `IG-*` Infographics, `SB-*` Comic Storyboards, `IP-*` IP Design, `EC-*` E-commerce), and **36 curated classic monochrome colors** (`C-01`–`C-36`).
+This repository curates **365 distinct hand-drawn and realistic visual styles** (supporting both `FA`~`FI` category IDs and legacy `001`–`382`), **194 composition layout patterns** (`SC-*` Social Cards, `IG-*` Infographics, `SB-*` Comic Storyboards, `IP-*` IP Design, `EC-*` E-commerce, `LG-*` Logo Design), and **36 curated classic monochrome colors** (`C-01`–`C-36`).
 
 Whether you are crafting social media post covers, educational infographics, architectural comparisons, or multi-panel narrative comics, you no longer need to memorize obscure art history terminology or struggle with complex compositions. **Simply choose a style number, layout ID, and theme color, supply your topic, and instantly get verified, high-fidelity bilingual prompts ready to paste into Midjourney, DALL-E 3, Flux, Stable Diffusion, or any other image generator.**
 
@@ -30,12 +30,14 @@ Whether you are crafting social media post covers, educational infographics, arc
 > The only small request: if this project helps you, or if your project is based on secondary development of this work, **please retain author yang0 and the original repository link** ([https://github.com/yang0/handraw-style](https://github.com/yang0/handraw-style)). Thank you for your support and respect for open source!
 
 > [!TIP]
-> ### 📚 Official Feishu Knowledge Base is Live
-> 🔗 **[👉 Click to Access Feishu Knowledge Base ↗](https://ecmn3m3i17.feishu.cn/wiki/space/7689222460876524523?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)**
-> 
-> 1. 🖼️ **Quick Visual Gallery**: Instant mobile & desktop browsing of all 365 styles and 170 layouts
-> 2. ❓ **Skill FAQ & Prompt Cheat Sheet**: Setup walkthroughs, troubleshooting tips, and ready-to-use prompt patterns
-> 3. 💡 **Entrepreneurship & Monetization**: Continuously updated real-world case studies and revenue strategies shared by the community
+> ### 🚀 Three Ways to Use Handraw (Synced Styles & Recipes)
+> | Option | Best For | Key Benefits | Link |
+> | :--- | :--- | :--- | :--- |
+> | **🌐 Web Studio** | Zero-setup instant generation | No API key or proxy needed; sign up & verify email for free starter generations + 20 community credits, curated Inspirations Vault & Works Square | **[👉 Open handraw-style.com ↗](https://handraw-style.com/?utm_source=github_readme)** |
+> | **💻 Desktop Client** | Power creators & social graphic series | Windows & macOS app: Style Atlas visual browser, 1-click Xiaohongshu graphic-text series, built-in Inspirations Vault, batch article illustration, community sharing for custom styles/layouts/prompts, and automatic updates | **[👉 Download Desktop Client ↗](https://handraw-style.com/?view=download&utm_source=github_readme)** |
+> | **🧩 Open-Source Skill** | Codex / Claude Code / Cursor users | 100% free & offline bilingual prompt engine + local visual gallery, with optional account sync to Web & Desktop | See Installation below |
+>
+> 📚 More resources: **[Official Feishu Knowledge Base ↗](https://ecmn3m3i17.feishu.cn/wiki/space/7689222460876524523?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)** · **[Inspirations Vault ↗](https://handraw-style.com/?view=inspirations&utm_source=github_readme)** · **[Community Works ↗](https://handraw-style.com/?view=works&utm_source=github_readme)**
 
 ---
 
@@ -43,8 +45,8 @@ Whether you are crafting social media post covers, educational infographics, arc
 
 | Creator Pain Point | How This Library Solves It |
 | :--- | :--- |
-| **Vague style descriptions lead to style drift** | **Numbered Indexing**: 381 systematically categorized visual styles (dual-indexed by FA~FI categories and 001–381), eliminating guess-and-pray prompting. |
-| **Monotonous composition; hard to format complex graphics** | **170 Layout Compositions**: 24 Social Cards, 38 Infographics, 71 Comic Storyboards, 13 IP Design, 24 E-commerce ready out-of-the-box. |
+| **Vague style descriptions lead to style drift** | **Numbered Indexing**: 382 systematically categorized visual styles (dual-indexed by FA~FI categories and 001–382), eliminating guess-and-pray prompting. |
+| **Monotonous composition; hard to format complex graphics** | **194 Layout Compositions**: 24 Social Cards, 38 Infographics, 71 Comic Storyboards, 13 IP Design, 24 E-commerce, 24 Logo Design ready out-of-the-box. |
 | **Chaotic color palettes lack a cohesive tonal mood** | **36 Curated Monochrome Colors**: Klein Blue, Sage Green, Hermes Orange, Payne's Grey, etc., setting pure and sophisticated tones with one click. |
 | **Text disconnects from art; awkward typography placement** | **Dual-Mode Workflow**: Seamlessly toggle between "Pure-Image Mode" (pure illustration) and "Graphic-Text Mode" (unified visual-textual composition). |
 | **Models ignore style keywords or lack style fidelity** | **Tiered Model Adaptation & Fallback**: Calibrated keyword activation for native models; automatic Reference Image Fallback (4-grid sheets) for all third-party models. |
@@ -118,7 +120,7 @@ Need to design festival campaign visuals, key art, or editorial social media pos
 情感基调：松弛闲适、温润拙朴、平衡从容、金秋诗意
 主题色：主色为柿子橙（Persimmon Orange），点缀色为普鲁士蓝（Prussian Blue）
 editorial风格：Contemporary Literati Ink Cartoon Editorial 风格
-画风：风格名称：#FE-053 (#268) · Contemporary Literati Ink Cartoon。参考作者/风格名称：当代人文水墨漫画。核心风格特征：现代生活人物、动物和日常小场景；白色或微暖纸面、大面积留白；毛笔和墨线快速画人物；线条松弛、粗细不一、枯湿自然、允许断笔和不闭合轮廓；人物高度概括、比例略笨拙，以姿态和动作表达情绪；人物是画面的主要视觉主体；场景保留少量必要元素；墨色为主，少量朱红、赭石、石绿、湖蓝局部点染；书法题字和朱红印章自然嵌入留白；整体拙朴、松弛、幽默、闲适；现代生活速写与中国写意笔墨结合。【如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】
+画风：风格名称：#FE-053 (#268) · Contemporary Literati Ink Cartoon。参考作者/风格名称：当代人文水墨漫画。核心风格特征：现代生活人物、动物和日常小场景；白色或微暖纸面、大面积留白；毛笔和墨线快速画人物；线条松弛、粗细不一、枯湿自然、允许断笔和不闭合轮廓；人物高度概括、比例略笨拙，以姿态和动作表达情绪；人物是画面的主要视觉主体；场景保留少量必要元素；墨色为主，少量朱红、赭石、石绿、湖蓝局部点染；书法题字和朱红印章自然嵌入留白；整体拙朴、松弛、幽默、闲适；现代生活速写与中国写意笔墨结合。【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】
 ```
 </details>
 
@@ -198,7 +200,7 @@ The illustration below shows text integrated harmoniously with the visual compos
 
 By default, the Skill crafts copyable prompts. When you explicitly request image generation, it optimizes the output based on verified model capabilities:
 
-- **Explicitly Calibrated Models (e.g., `gpt-image-2`)**: Full activation hierarchy for all 381 styles: Style/Author Name → Positive Core Traits → Reference Image only when traits alone cannot reliably trigger the style, avoiding unnecessary image passing that might over-constrain the composition.
+- **Explicitly Calibrated Models (e.g., `gpt-image-2`)**: Full activation hierarchy for all 382 styles: Style/Author Name → Positive Core Traits → Reference Image only when traits alone cannot reliably trigger the style, avoiding unnecessary image passing that might over-constrain the composition.
 - **Third-Party & General Models (Midjourney, Flux, Stable Diffusion, Imagen, Gemini, etc.)**: Employs the rock-solid **Reference Image Fallback** strategy. The Skill provides a 1024x1024 4-grid standard reference image or file path, ensuring 100% faithful reproduction of linework, texture, and color palette without prompt drift.
 - **Open for Community Benchmarks**: Capability definitions reside in `skills/handdraw-style-prompter/references/model_capabilities.json`. Pull requests for other model evaluations are warmly welcomed!
 
@@ -216,19 +218,19 @@ Style: FH-039 (193), Theme: Tang Dynasty Night Banquet
 
 ## Featured Styles Preview
 
-Here is a contact sheet preview of featured hand-drawn illustration styles (FA-001–FA-016, formerly 001–381):
+Here is a contact sheet preview of featured hand-drawn illustration styles (FA-001–FA-016, formerly 001–382):
 
 ![Featured Styles Preview (FA-001–FA-016)](images/A_001-016.webp)
 
-- 🖼️ **[👉 Browse All Style Sheets (381 Styles Visual Contact Sheets, indexed by FA~FI / 001–381)](STYLES_en.md)**
-- 📄 **[View Detailed Style Metadata (381 Styles Table & Core Traits)](styles_200_reorganized.md)**
+- 🖼️ **[👉 Browse All Style Sheets (382 Styles Visual Contact Sheets, indexed by FA~FI / 001–382)](STYLES_en.md)**
+- 📄 **[View Detailed Style Metadata (382 Styles Table & Core Traits)](styles_200_reorganized.md)**
 - 💻 *(For offline interactive search and enlargement, open `skills/handdraw-style-prompter/gallery/index.html` in your local browser)*
 
 ---
 
 ## Layout Compositions Showcase
 
-In addition to 365 illustration and realistic visual styles, this library includes **170 composition layout patterns**, covering social cards, data infographics, multi-panel storyboards, IP design, and e-commerce. Combine any style with any layout with a single command.
+In addition to 365 illustration and realistic visual styles, this library includes **194 composition layout patterns**, covering social cards, data infographics, multi-panel storyboards, IP design, and e-commerce. Combine any style with any layout with a single command.
 
 ### 1. Social Cards (21 Layouts)
 
@@ -276,7 +278,15 @@ Ideal for e-commerce single product hero shots, multi-angle views, detail closeu
 
 ---
 
-- 💡 **[👉 Enter Full Layout Visual Sheet to Browse All 170 Layouts & Prompts ↗](LAYOUTS_en.md)**
+### 6. Logo Design
+
+The Handraw Skill and local gallery provide a standalone symbol, wordmark, combination mark, and badge as `LG-001` through `LG-004`. Style and theme color are optional.
+
+[View Logo Design Layouts](LAYOUTS_en.md#logo)
+
+---
+
+- 💡 **[👉 Enter Full Layout Visual Sheet to Browse All 194 Layouts & Prompts ↗](LAYOUTS_en.md)**
 - 💻 *(For offline interactive search and category filtering, open `skills/handdraw-style-prompter/gallery/layouts.html` in your local browser)*
 
 ---

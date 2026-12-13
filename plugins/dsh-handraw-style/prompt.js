@@ -1,6 +1,6 @@
 const invalid = (message, status = 400) => Object.assign(new Error(message), { status });
 const text = (value, max = 3000) => typeof value === 'string' ? value.trim().slice(0, max) : '';
-const graphicSuffix = '【如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】';
+const graphicSuffix = '【图片必须有文字。 如果主题直白包含画面元素那就按主题出图，文案由你来升华，但是不要直接描述画面。 如果主题比较概念化，那么文案和主题尽量保持一致，如果文案较长由你提炼，由你先设计画面隐喻（人类和非人类都行）再出图   。    文字参与构图，图文一体】';
 const redrawZh = '【请只提取人物的五官特征和姿态，场景轮廓，在画风上严格按 选择的风格重新画，不要在原照片上加质感。】';
 const redrawEn = '[Extract only the character\'s facial features and posture, and the scene contours. Strictly redraw from scratch according to the selected style; do not add texture or filters onto the original photo.]';
 const photoTypesZh = ['跨界续绘','撕纸第二世界','越界破框','微缩浮岛','记忆图谱','悬浮落地','正负形咬合'];

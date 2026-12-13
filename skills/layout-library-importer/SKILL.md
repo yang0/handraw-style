@@ -1,6 +1,6 @@
 ---
 name: layout-library-importer
-description: Add a supplied layout image and bilingual layout prompt to the local handdraw-style layout library and gallery. Use for new SC-* social-card or IG-* infographic layouts; do not use for style-number imports.
+description: Add a supplied layout image and bilingual layout prompt to the local Handraw layout library and gallery. Supports social cards, infographics, storyboards, IP cards, e-commerce and Logo layouts.
 ---
 
 # Layout Library Importer
@@ -13,7 +13,7 @@ Work from the repository root and read the live implementation before editing:
 
 - `skills/handdraw-style-prompter/references/layouts.json` is the layout index.
 - `skills/handdraw-style-prompter/references/layouts/*.md` is the authoritative bilingual prompt content.
-- `images/layouts/social-cards/`, `images/layouts/infographics/`, `images/layouts/comic-storyboards/`, and `images/layouts/ip-characters/` hold the layout images; canonical assets use WebP.
+- Category directories under `images/layouts/` hold canonical WebP assets. Logo layout previews live in `images/layouts/logo/`.
 - `skills/handdraw-style-prompter/scripts/build_layout_gallery.py` rebuilds the derived gallery.
 - `skills/handdraw-style-prompter/scripts/validate_library.py` is the full validation command.
 
@@ -27,7 +27,7 @@ Unless the user explicitly asks to rebuild, treat consecutive layout imports as 
 
 When the user says `重建索引`, rebuild the layout gallery once from the accumulated canonical index and run the full validation and whitespace check. The canonical index is `references/layouts.json`; this request means regenerate and validate its derived gallery, not recreate the index entries already recorded.
 
-1. Determine the next ID from the live index. Use the next number within the requested category: `SC-###` for `social-card`, `IG-###` for `infographic`, `SB-###` for `comic-storyboard`, `IP-###` for `ip-character`. Never reuse an existing ID or infer a number from a filename alone.
+1. Determine the next ID from the live index. Use the next number within the requested category: `SC-###` for `social-card`, `IG-###` for `infographic`, `SB-###` for `comic-storyboard`, `IP-###` for `ip-character`, `EC-###` for `ecommerce`, and `LG-###` for `logo`. Never reuse an existing ID or infer a number from a filename alone.
 2. Treat the user-supplied image as the canonical visual source. The repository asset must always use the `.webp` extension. If the supplied image is already WebP, copy it to the category directory with the new ID. If it is another format, convert it to WebP losslessly using Python:
 
    ```powershell
