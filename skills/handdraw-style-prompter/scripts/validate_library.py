@@ -391,7 +391,7 @@ def main() -> None:
     if invalid_layout.returncode == 0 or "Unknown layout ID" not in (invalid_layout.stderr + invalid_layout.stdout):
         fail("unknown layout ID does not fail clearly")
     logos = [layout for layout in layouts if layout["category"] == "logo"]
-    expected_logo_ids = [f"LG-{idx:03}" for idx in range(1, 19)]
+    expected_logo_ids = [f"LG-{idx:03}" for idx in range(1, 25)]
     if [layout["id"] for layout in logos] != expected_logo_ids:
         fail(f"logo index must contain LG-001 through {expected_logo_ids[-1]} in order")
     if f'Logo 设计 <span>{len(logos)}</span>' not in layout_gallery:

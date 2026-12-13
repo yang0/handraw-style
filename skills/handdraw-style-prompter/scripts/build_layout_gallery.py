@@ -188,7 +188,7 @@ const I18N = {{
       "comic-storyboard": "漫画分镜：多格连续叙事、镜头节奏分明，适合故事阐述与趣味条漫表达",
       "ip-character": "IP设计流程建议：先设计IP-001，出图后输入提示词：[把图片加入角色库]，后面即可持续引用基准图生成系列物料",
       "ecommerce": "电商：图片只做业务场景演示，不做排版演示，根据商品不同，出的图可能完全不同",
-      "logo": "Logo 设计：覆盖独立图形、品牌字标、图文组合、徽章、图文共构、负空间、花押、一笔画、模块几何、书法篆刻、角色贴纸、轻意象小店、复古徽记、主理人肖像与 App 图标",
+      "logo": "Logo 设计：覆盖消费品牌与工业理性全场景，涵盖独立图形、字标、徽章、负空间、花押、一笔画、模块几何、书法篆刻、日式极简、吉祥物，以及硬朗切角字标、等距立体几何、德瑞理性网格、锐利动势斜切、精密线构与重块断口标牌等高泛用工业风格",
       "exclusive": "限定新图型：官网与电脑版专属及社群共创排版模板，无需抄提示词，点开卡片即可直接出图"
     }},
     copyBtn: "复制排版提示词",
@@ -226,7 +226,7 @@ const I18N = {{
       "comic-storyboard": "Comic Storyboards: Multi-panel continuous sequential narrative with cinematic pacing, ideal for storytelling and entertaining comics.",
       "ip-character": "IP Design Workflow: Design IP-001 first. After generation, enter prompt: [Add image to character library], then reference this base image for subsequent visuals.",
       "ecommerce": "E-commerce: Images are for business scenario demonstration only, not layout templates; actual visuals will vary based on product inputs.",
-      "logo": "Logo Design: Covers symbol marks, wordmarks, combinations, badges, negative space, monograms, monoline, corporate geometry, calligraphy, seals, mascots, indie marks, vintage crests, portraits, and app icons.",
+      "logo": "Logo Design: Covers both consumer and versatile industrial/B2B visual styles—symbols, wordmarks, badges, negative space, monograms, monoline, corporate geometry, calligraphy, seals, mascots, plus heavy chamfered wordmarks, isometric geometry, Swiss-German grid minimalism, kinetic slanted vectors, precision technical lines, and heavy stencil/framed marks.",
       "exclusive": "Exclusive Layouts: Curated Web & Desktop layouts and community templates. Click any card to generate directly."
     }},
     copyBtn: "Copy Layout Prompt",

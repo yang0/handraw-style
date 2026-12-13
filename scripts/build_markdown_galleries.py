@@ -259,8 +259,8 @@ def build_layouts_md() -> None:
          "适合电商商品展示、主图详情页、卖点拆解、使用场景及选购决策。结构包含单品主图、多视角、参数尺寸、材质解析与对比优势等。",
          "Ideal for e-commerce product showcases, PDP hero images, feature callouts, lifestyle scenarios, and buying guides. Includes single product hero, multi-angle views, specs, material breakdown, and comparative advantage."),
         ("logo", f"6. Logo 设计（{counts['logo']} 种）", f"6. Logo Design ({counts['logo']} Layouts)",
-         f"涵盖 {counts['logo']} 种经典与创意 Logo 类型，包括独立图形、字标、徽章、日式留白极简标志与独立吉祥物图形标，可与画风和主题色组合。",
-         f"Covers {counts['logo']} core and creative logo types, including symbols, wordmarks, badges, Japanese minimalist marks, and standalone mascot marks. Combine with any style and theme color."),
+         f"涵盖 {counts['logo']} 种消费端与工业理性领域高泛用 Logo 风格，包括独立图形、字标、徽章、日式留白极简、吉祥物，以及硬朗切角字标、等距立体几何、德瑞理性网格、锐利动势斜切、精密线构与重块断口标牌，可与画风和主题色自由组合。",
+         f"Covers {counts['logo']} versatile consumer and industrial/B2B logo styles, including symbols, wordmarks, badges, Japanese minimalism, mascots, plus heavy chamfered wordmarks, isometric geometry, Swiss-German grids, kinetic slanted vectors, precision technical lines, and heavy stencil/framed marks. Combine freely with any style and theme color."),
     ]
 
     # 1. Chinese LAYOUTS.md

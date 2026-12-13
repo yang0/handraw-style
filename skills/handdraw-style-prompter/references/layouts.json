@@ -2437,6 +2437,60 @@
     "name_en": "Standalone Mascot Mark"
   },
   {
+    "id": "LG-019",
+    "category": "logo",
+    "name": "硬朗切角字标",
+    "image": "../../../images/layouts/logo/LG-019.webp",
+    "prompt_file": "layouts/LG-019.md",
+    "keywords": ["Logo", "工业", "硬朗", "切角", "无衬线字标", "几何粗体", "力量感", "B2B", "Chamfered Wordmark"],
+    "name_en": "Heavy Chamfered Wordmark"
+  },
+  {
+    "id": "LG-020",
+    "category": "logo",
+    "name": "等距立体几何标",
+    "image": "../../../images/layouts/logo/LG-020.webp",
+    "prompt_file": "layouts/LG-020.md",
+    "keywords": ["Logo", "工业", "等距", "轴测", "立体几何", "结构感", "精密", "B2B", "Isometric Geometric"],
+    "name_en": "Isometric Geometric Mark"
+  },
+  {
+    "id": "LG-021",
+    "category": "logo",
+    "name": "德瑞理性网格标",
+    "image": "../../../images/layouts/logo/LG-021.webp",
+    "prompt_file": "layouts/LG-021.md",
+    "keywords": ["Logo", "工业", "德系", "瑞士国际主义", "包豪斯", "网格", "极简理性", "B2B", "Swiss Grid"],
+    "name_en": "Swiss-German Grid Mark"
+  },
+  {
+    "id": "LG-022",
+    "category": "logo",
+    "name": "锐利动势斜切标",
+    "image": "../../../images/layouts/logo/LG-022.webp",
+    "prompt_file": "layouts/LG-022.md",
+    "keywords": ["Logo", "工业", "斜切", "动势", "锐利", "矢量", "推进感", "力量感", "Kinetic Slanted"],
+    "name_en": "Kinetic Slanted Vector Mark"
+  },
+  {
+    "id": "LG-023",
+    "category": "logo",
+    "name": "精密线构几何标",
+    "image": "../../../images/layouts/logo/LG-023.webp",
+    "prompt_file": "layouts/LG-023.md",
+    "keywords": ["Logo", "工业", "精密线构", "等宽线条", "几何折角", "理性", "系统感", "Technical Line"],
+    "name_en": "Precision Technical Line Mark"
+  },
+  {
+    "id": "LG-024",
+    "category": "logo",
+    "name": "重块断口标牌标",
+    "image": "../../../images/layouts/logo/LG-024.webp",
+    "prompt_file": "layouts/LG-024.md",
+    "keywords": ["Logo", "工业", "重块", "断口", "标牌", "切角框", "单色高识别", "硬派", "Heavy Stencil"],
+    "name_en": "Heavy Stencil & Framed Mark"
+  },
+  {
     "id": "SC-001",
     "category": "social-card",
     "name": "上文下图社媒卡",

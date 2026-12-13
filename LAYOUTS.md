@@ -2,9 +2,9 @@
   <strong>中文</strong> | <a href="LAYOUTS_en.md">English</a>
 </p>
 
-# 排版图型完整图鉴（188 种）
+# 排版图型完整图鉴（194 种）
 
-> 这里收录了本库全部 **188 种排版图型**（社媒卡、信息图、漫画分镜、IP设计、电商、Logo 设计）的图片预览与排版提示词。在 AI 生图时直接指定图型编号（如 `SC-001`、`IG-003`、`SB-002`、`IP-001`、`EC-001`、`LG-001`），即可精确控制画面的构图版式与排版层次。
+> 这里收录了本库全部 **194 种排版图型**（社媒卡、信息图、漫画分镜、IP设计、电商、Logo 设计）的图片预览与排版提示词。在 AI 生图时直接指定图型编号（如 `SC-001`、`IG-003`、`SB-002`、`IP-001`、`EC-001`、`LG-001`），即可精确控制画面的构图版式与排版层次。
 
 > 💡 **排版图型架构机制**：
 > - **确定性静态排版（纯文本直接拼接型）**：包括 `SC-001`~`SC-020`、`IG` 系列与 `SB` 系列等绝大多数图型，拓扑单一固定，模板直接拼接画风与主题；
@@ -17,7 +17,7 @@
 - [3. 漫画分镜（71 种）](#comic-storyboards)
 - [4. IP设计（13 种）](#ip-characters)
 - [5. 电商（24 种）](#ecommerce)
-- [6. Logo 设计（18 种）](#logo)
+- [6. Logo 设计（24 种）](#logo)
 
 ---
 
@@ -130,9 +130,9 @@
 ---
 
 <a id="logo"></a>
-## 6. Logo 设计（18 种）
+## 6. Logo 设计（24 种）
 
-涵盖 18 种经典与创意 Logo 类型，包括独立图形、字标、徽章、日式留白极简标志与独立吉祥物图形标，可与画风和主题色组合。
+涵盖 24 种消费端与工业理性领域高泛用 Logo 风格，包括独立图形、字标、徽章、日式留白极简、吉祥物，以及硬朗切角字标、等距立体几何、德瑞理性网格、锐利动势斜切、精密线构与重块断口标牌，可与画风和主题色自由组合。
 
 | 效果预览 | 效果预览 | 效果预览 |
 | :---: | :---: | :---: |
@@ -142,5 +142,7 @@
 | <img src='images/layouts/logo/LG-010.webp' width='260' alt='LG-010 书法笔触招牌字标'><br>**LG-010** · 书法笔触招牌字标<br><details><summary>查看排版提示词</summary><br>书法笔触招牌字标（Calligraphic Wordmark）：以富有笔势节奏与墨韵的毛笔手写体呈现品牌名称，具商铺招牌感，可点缀小印章。</details> | <img src='images/layouts/logo/LG-011.webp' width='260' alt='LG-011 东方篆刻印章标志'><br>**LG-011** · 东方篆刻印章标志<br><details><summary>查看排版提示词</summary><br>东方篆刻印章标志（Oriental Seal Mark）：以方印、圆印或随形印的朱文或白文印面结构呈现品牌汉字或图印一体造型。</details> | <img src='images/layouts/logo/LG-012.webp' width='260' alt='LG-012 角色互动贴纸字标'><br>**LG-012** · 角色互动贴纸字标<br><details><summary>查看排版提示词</summary><br>角色互动贴纸字标（Mascot Sticker Mark）：由品牌卡通角色与醒目字标穿插互动，整体收拢为紧凑的贴纸式标志轮廓。</details> |
 | <img src='images/layouts/logo/LG-013.webp' width='260' alt='LG-013 轻意象留白小店字标'><br>**LG-013** · 轻意象留白小店字标<br><details><summary>查看排版提示词</summary><br>轻意象留白小店字标（Airy Indie Wordmark）：小巧轻松的手绘意象搭配松弛手写字标与大面积留白，具独立小店治愈感。</details> | <img src='images/layouts/logo/LG-014.webp' width='260' alt='LG-014 复古多层招牌徽记'><br>**LG-014** · 复古多层招牌徽记<br><details><summary>查看排版提示词</summary><br>复古多层招牌徽记（Vintage Crest Emblem）：由拱形副标、中央核心图腾、粗壮主字标与缎带或年份等元素层叠构成的老招牌式徽章。</details> | <img src='images/layouts/logo/LG-015.webp' width='260' alt='LG-015 主理人肖像品牌标'><br>**LG-015** · 主理人肖像品牌标<br><details><summary>查看排版提示词</summary><br>主理人肖像品牌标（Portrait Brand Mark）：以高度概括的图形化人物肖像（可基于参考照片重绘）结合品牌字标构成的个人或工作室标志。</details> |
 | <img src='images/layouts/logo/LG-016.webp' width='260' alt='LG-016 App 圆角图标标志'><br>**LG-016** · App 圆角图标标志<br><details><summary>查看排版提示词</summary><br>App 圆角图标标志（App Icon Mark）：置入现代大圆角正方形图标容器内的简洁居中核心符号，适合数字产品与移动应用。</details> | <img src='images/layouts/logo/LG-017.webp' width='260' alt='LG-017 日式留白极简标志'><br>**LG-017** · 日式留白极简标志<br><details><summary>查看排版提示词</summary><br>日式留白极简标志（Japanese Minimalist Mark）：以一个由主题提炼的简洁图形为视觉主体，在开阔留白中形成轻微偏心而稳定的平衡。使用少量清晰形块和克制的色彩，必要时加入一处小点缀调节重心。若主题提供品牌名，以小字标伴随主体并留出呼吸间距；若没有提供品牌名，只呈现图形。</details> | <img src='images/layouts/logo/LG-018.webp' width='260' alt='LG-018 独立吉祥物图形标'><br>**LG-018** · 独立吉祥物图形标<br><details><summary>查看排版提示词</summary><br>独立吉祥物图形标（Standalone Mascot Mark）：从主题提炼一个原创品牌角色，用头部、半身或全身中最易辨认的一种比例构成单一紧凑剪影。保留一到两个有辨识度的轮廓特征，并用简洁表情和清晰色块表现角色性格，使角色缩小后仍易辨认。只呈现一枚无字角色图形，四周留白。</details> |
+| <img src='images/layouts/logo/LG-019.webp' width='260' alt='LG-019 硬朗切角字标'><br>**LG-019** · 硬朗切角字标<br><details><summary>查看排版提示词</summary><br>硬朗切角字标（Heavy Chamfered Wordmark）：仅以厚重有力的几何无衬线字体呈现品牌名称，不附加独立大图标。在笔画转角或端点融入统一角度的 45° 利落切角或结构切口，字距紧实稳固，可配一条简洁硬朗的基线或高对比色块点缀。采用纯平面矢量呈现，用色克制，置于纯净单色背景中央并保留充足四周留白。</details> | <img src='images/layouts/logo/LG-020.webp' width='260' alt='LG-020 等距立体几何标'><br>**LG-020** · 等距立体几何标<br><details><summary>查看排版提示词</summary><br>等距立体几何标（Isometric Geometric Mark）：将主题抽象为基于 30°/60° 等距轴测网格的简洁立体几何符号，通过清晰的平面明暗分面与均匀等宽的负空间缝隙呈现精密结构感与空间体量。若主题提供品牌名，以干净利落的无衬线字标稳重排布于图形下方或右侧；若未提供，则仅呈现符号。采用纯平面矢量色块呈现，置于纯净单色背景中央并保留充足四周留白。</details> | <img src='images/layouts/logo/LG-021.webp' width='260' alt='LG-021 德瑞理性网格标'><br>**LG-021** · 德瑞理性网格标<br><details><summary>查看排版提示词</summary><br>德瑞理性网格标（Swiss-German Grid Mark）：遵循包豪斯与瑞士国际主义网格秩序，由一枚极度克制的数学比例抽象几何符号与严谨冷静的无衬线字标按严格模数对齐构成。画面以黑、白或深灰为主调，仅点缀单一高识别纯色强化秩序焦点，去除一切多余装饰与渐变。采用纯平面矢量呈现，置于纯净单色背景中央并保留充足四周留白。</details> |
+| <img src='images/layouts/logo/LG-022.webp' width='260' alt='LG-022 锐利动势斜切标'><br>**LG-022** · 锐利动势斜切标<br><details><summary>查看排版提示词</summary><br>锐利动势斜切标（Kinetic Slanted Vector Mark）：将主题提炼为带有统一前倾角度、锐利斜切面或渐进条带节奏的简洁动态几何符号，以实心块面与利落负形切口传递力量感、效率感与向前推进的张力。若主题提供品牌名，搭配稳健有力的无衬线字标协调组合；若未提供，则仅呈现符号。采用纯平面矢量呈现，用色克制，置于纯净单色背景中央并保留充足四周留白。</details> | <img src='images/layouts/logo/LG-023.webp' width='260' alt='LG-023 精密线构几何标'><br>**LG-023** · 精密线构几何标<br><details><summary>查看排版提示词</summary><br>精密线构几何标（Precision Technical Line Mark）：以均匀等宽的精密几何线条、规范折角与严谨圆弧勾勒主题核心符号，可融入极少量克制的几何节点或基准细线以强化系统秩序与精密度量感，线条锋利干净、比例准确。若主题提供品牌名，以冷静简洁的几何无衬线字标搭配；若未提供，则仅呈现符号。采用纯平面矢量呈现，置于纯净单色背景中央并保留充足四周留白。</details> | <img src='images/layouts/logo/LG-024.webp' width='260' alt='LG-024 重块断口标牌标'><br>**LG-024** · 重块断口标牌标<br><details><summary>查看排版提示词</summary><br>重块断口标牌标（Heavy Stencil & Framed Mark）：以厚重凝练的实心几何块面配合利落的结构断口或简洁直线切角外框，将核心图形与大写无衬线字标紧凑整合为高耐久度标识形态。造型极致简练、去除琐碎细节，确保在单色、小尺寸及实体压印喷涂环境下依然清晰有力。采用纯平面矢量呈现，置于纯净单色背景中央并保留充足四周留白。</details> |
 
 ---
