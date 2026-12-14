@@ -1,7 +1,7 @@
 {
   "version": 1,
   "capacity": 16,
-  "active_start": 380,
-  "filled": 3,
-  "next_cell": 4
+  "active_start": 396,
+  "filled": 1,
+  "next_cell": 2
 }

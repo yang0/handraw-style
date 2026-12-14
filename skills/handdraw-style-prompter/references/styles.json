@@ -756,6 +756,27 @@
     "traits": "欧洲民间艺术与当代独立手绘动画美学融合，采用哑光蛋彩、水粉与细腻油彩混合绘画质感，具有雕塑式人物造型与诗意超现实主义气息。人物采用大胆几何化体块、圆弧形身体轮廓、宽大斗篷与简洁雕塑式五官；服装大面积色块配细密手绘圆点、菱形格纹与植物纹样；深青蓝、墨绿、青黑冷色湿地环境配局部朱红服饰与暖橙光源，质朴诗意富有民间寓言感。"
   },
   {
+    "number": "FB-069",
+    "group": "FB 经典绘本叙事 / Picture Book & Watercolor",
+    "reference": "波斯细密画动画",
+    "generation_name": "Persian Miniature Animation",
+    "traits": "波斯古典细密画视觉语言，平面化、俯仰同视的叙事空间与极度精细的轮廓线条；采用高纯度宝石色矿物颜料与点缀性古金箔装饰，配色以深群青、松石绿、朱红与象牙白为核心，建筑、植物纹样与流水以繁复而富有秩序的几何装饰图案层层展开，呈现古老手绘金书般的华丽质感。"
+  },
+  {
+    "number": "FB-070",
+    "group": "FB 经典绘本叙事 / Picture Book & Watercolor",
+    "reference": "逆光绘本奇幻",
+    "generation_name": "Backlit Fantasy Storybook",
+    "traits": "高品质二维手绘奇幻绘本动画风格，以奶油白与金黄逆光穿透冷青蓝森林阴影，营造强烈的冷暖光影层次与清透空气感；笔触细腻柔润并带方向性毛羽纹理，善用微缩与宏大之间的视觉尺度反差和沿边缘分布的金色光晕，营造明亮温柔、充满冒险气息的森林童话空间。"
+  },
+  {
+    "number": "FB-071",
+    "group": "FB 经典绘本叙事 / Picture Book & Watercolor",
+    "reference": "高彩植物童话水粉",
+    "generation_name": "Vivid Botanical Gouache Fantasy",
+    "traits": "高彩度植物童话二维手绘水粉风格，清晰灵动的线条轮廓搭配柔软不透明水粉色块；画面以饱和钴蓝、草绿、深林绿与奶油白为视觉骨架，点缀明快野花色块；植物以不规则实色笔刷形状保留鲜明叶片与花瓣剪影，在清透明亮的自然日光下构建活力四射、轻盈干净的夏日平面绘画空间。"
+  },
+  {
     "number": "FC-001",
     "group": "FC 现代平面艺术 / Modern Graphic & Pop",
     "reference": "Jon Burgerman",
@@ -992,6 +1013,13 @@
     "reference": "现代艺术水粉插画风",
     "generation_name": "Modern European Gouache & Colored Pencil Illustration",
     "traits": "现代欧洲独立艺术插画，平面设计感强烈的手绘水粉与彩色铅笔混合媒介，鲜明纯净的色彩，大胆而克制的互补色搭配，大面积几何化色块，不规则的手工绘画边缘，轻微干笔纹理与细密铅笔排线。人物五官夸张但非幼态，纤细四肢与宽松大廓形服装形成比例反差。自然白背景，非对称平衡构图，强调剪影、形状节奏与负空间，弱化立体光影。"
+  },
+  {
+    "number": "FC-035",
+    "group": "FC 现代平面艺术 / Modern Graphic & Pop",
+    "reference": "复古几何水粉",
+    "generation_name": "Retro Geometric Editorial Gouache",
+    "traits": "先锋欧美复古二维水粉动画，带有二十世纪中期时装插画般的锐利几何造型与夸张动态比例；色彩采用砖红、深青灰、奶油白与炭黑限定色板，以不透明水粉色块结合薄层干刷笔痕及局部刮擦边缘塑形，通过重复建筑几何与大胆透视构建戏剧性复古海报空间。"
   },
   {
     "number": "FD-001",
@@ -1771,6 +1799,20 @@
     "traits": "东方清透风格化三维艺术动画，融合中国古典雕塑、东方水墨意境及极简服装设计。修长非写实头身比例、简洁立体五官、哑光肌肤、平视正脸与克制神态。交领、宽袖、长袍、披肩构成明确几何剪影，柔软丝绸与半透明薄纱自然垂坠；高明度低饱和的月白、雾蓝、青绿与淡朱砂、灰紫配色，极简浅灰蓝背景与柔和漫射光、轻微地面反射。"
   },
   {
+    "number": "FE-070",
+    "group": "FE 新国风与传统工艺 / Chinese Traditional & Folk Craft",
+    "reference": "东方几何史诗",
+    "generation_name": "Geometric Eastern Epic 2D Animation",
+    "traits": "东方幻想二维动画美学，高度几何化的造型语言与大面积简练色块构成；轮廓硬朗鲜明，善用三角与梯形等宏观几何结构建立史诗尺度反差，搭配深墨青前景、雾蓝中景与淡紫粉天光的层叠空气透视，点缀局部干笔刷痕与秩序化留白。"
+  },
+  {
+    "number": "FE-071",
+    "group": "FE 新国风与传统工艺 / Chinese Traditional & Folk Craft",
+    "reference": "金箔岩彩装饰画",
+    "generation_name": "Gilded Mineral Pigment Decorative Art",
+    "traits": "东方装饰性金箔岩彩视觉语言，矿物颜料颗粒细腻分布且色层饱满哑光，以群青、石绿、淡青与温润古金为主色；画面讲究疏密对比与二维平面构成韵律，纹理上保留不均匀的哑光金箔微光反射与细微横向画笔底纹，局部辅以精细线描刻画脉络与层次。"
+  },
+  {
     "number": "FF-001",
     "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
     "reference": "OscarAI",
@@ -1902,6 +1944,34 @@
     "reference": "超现实 3D 卡通肖像",
     "generation_name": "Hyperreal 3D Cartoon Portrait",
     "traits": "超现实 3D 卡通肖像，超大头部，夸张但可辨识的面部特征，真实的皮肤毛孔，细微皱纹，自然瑕疵，次表面散射，逼真的眼睛，详细的发丝，[标志性服装]，[富有表现力的姿势]，幽默的比例，逼真的皮肤/毛发着色器，高分辨率 PBR 纹理，照片级真实 CGI 渲染，电影工作室灯光"
+  },
+  {
+    "number": "FF-020",
+    "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
+    "reference": "都市浪漫3D风格",
+    "generation_name": "Stylized Urban Romance 3D",
+    "traits": "欧美风格化三维动画电影质感，造型修长挺拔，具有清晰雕塑感的几何折面转折与半哑光微颗粒肤质；色彩运用深海蓝冷调环境光与高纯度琥珀暖光形成戏剧性浪漫对比，衣料保留自然垂坠与布纹质感，兼具现代时尚插画的气质与电影级情绪氛围。"
+  },
+  {
+    "number": "FF-021",
+    "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
+    "reference": "哥特瓷偶定格动画",
+    "generation_name": "Gothic Porcelain Stop-Motion 3D",
+    "traits": "高级欧式哥特童话风格化三维偶动画美学，主体呈修长优雅的微缩雕塑轮廓，面部呈冷米白哑光素瓷质感与淡淡自然腮红；织物与道具强调毛呢、丝绒、做旧皮革的手工真实肌理，搭配午夜蓝、炭黑、暗红配色与柔和琥珀侧光，营造冷静神秘的古典童话韵味。"
+  },
+  {
+    "number": "FF-022",
+    "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
+    "reference": "情绪潮玩3D风格",
+    "generation_name": "Moody Designer Art Toy 3D",
+    "traits": "独立设计师潮玩三维动画质感，标志性的夸张大头圆比例与简化微表情，五官小巧、眼神微垂带有冷淡松弛的都市幽默感；采用半哑光蜜桃粉渐变涂装与柔和泛红细节，服饰与配饰呈超大廓形并保有棉布绒面的触感，配合纯净天空或极简体积感空间衬托强烈角色剪影。"
+  },
+  {
+    "number": "FF-023",
+    "group": "FF 3D黏土毛毡与纸雕 / 3D Clay, Felt & Papercraft",
+    "reference": "高精材质童话3D",
+    "generation_name": "Material-Rich Stylized Fantasy 3D",
+    "traits": "高品质风格化三维动画电影质感，圆润而有骨相支撑的体块造型配合次表面散射柔润肤质、成束螺旋质感立体头发与方向性生物毛发；织物可见精细经纬与刺绣凹凸，金属与玻璃保留细腻高光边缘，采用低明度紫调与柔光暖金轮廓光的影视级布光，兼具艺术造型与商业动画电影精度。"
   },
   {
     "number": "FG-001",
@@ -2084,6 +2154,27 @@
     "reference": "日系波普潮流贴纸风",
     "generation_name": "Japanese Pop Sticker Anime Poster",
     "traits": "日系波普动漫海报插画、满版构图、高饱和赛璐璐平涂、粗描边潮流贴纸质感、强烈广角镜头畸变与冲击力透视视角、动态活泼、主题拟人化装饰与约5个主题配套道具环绕、高密度主题小元素铺满全画背景、整体色彩严格统一在主题色系内、可选带粗描边与主题点缀的泡泡体文字"
+  },
+  {
+    "number": "FG-027",
+    "group": "FG 动漫和赛璐璐 / Anime, Cel Animation & Retro Game",
+    "reference": "欧式手绘电影",
+    "generation_name": "European Indie Painterly 2D Film",
+    "traits": "欧洲独立二维动画电影风格，粗细变化的手绘墨水轮廓线结合薄层不透明水粉质感，色彩以温暖柔粉与冷灰蓝对比为主；造型略带夸张的灵动比例与克制干笔肌理，保留自然微瑕与平面层次，呈现富有温度与生活叙事感的欧洲手绘动画质感。"
+  },
+  {
+    "number": "FG-028",
+    "group": "FG 动漫和赛璐璐 / Anime, Cel Animation & Retro Game",
+    "reference": "东方复古赛璐璐",
+    "generation_name": "Classical Eastern Cel Animation",
+    "traits": "传统东方题材复古赛璐璐二维动画美学，线条采用有粗细韵律的细墨轮廓线，色彩以杏黄、珊瑚红、胭脂粉、暮紫及深木棕为主，人物与前景呈不透明平涂色面及少量明快硬边阴影，背景采用柔和手绘水粉层叠晕染并保留清晰的空气透视层次，完美再现经典胶片动画手绘分层质感。"
+  },
+  {
+    "number": "FG-029",
+    "group": "FG 动漫和赛璐璐 / Anime, Cel Animation & Retro Game",
+    "reference": "欧美复古赛璐璐",
+    "generation_name": "Mid-Century Western Cel Animation",
+    "traits": "二十世纪中叶经典欧美复古二维动画电影美学，融合1950年代时装插画的优雅干练气质；造型采用窄细流畅轮廓线与暖桃平涂辅以少量硬边阴影块面，服饰注重简洁几何裁剪与复古图案，配色以暖金、奶油白、蓝灰与黑色构成典雅浪漫的黄金时代动画视觉语言。"
   },
   {
     "number": "FH-001",
@@ -2413,6 +2504,13 @@
     "reference": "复古欧洲雕塑感手绘动画风",
     "generation_name": "Vintage European Sculptural Tempera Animation",
     "traits": "复古欧洲独立艺术动画，融合民间人物绘画、几何化雕塑造型与细腻蛋彩、水粉般的手绘质感。人物采用艺术化比例、大面积概括性发型、半睁杏仁眼、红润鼻尖与脸颊、细小雀斑及克制疏离神情；服装采用大胆体块、手绘几何纹样及方向性纤维笔触；大面积低饱和单色背景，正面半身肖像，橄榄绿、墨黑、象牙白与深朱红古典克制配色。"
+  },
+  {
+    "number": "FH-048",
+    "group": "FH 先锋实验与综合媒介 / Mixed Media & Impasto Arts",
+    "reference": "超现实艺术拼贴",
+    "generation_name": "Surreal Editorial Collage Art",
+    "traits": "高级艺术编辑混合媒介拼贴，将复古摄影纹理、古典石雕质感、植物图鉴线条与建筑几何影像重组为富有秩序的超现实画面；拥有清晰的裁切轮廓与自然撕纸纤维边缘，善用尺度错位制造视觉张力，配色以古金、砖红、暗蓝与奶油白纸底为主，保留细微纸张肌理。"
   },
   {
     "number": "FI-001",

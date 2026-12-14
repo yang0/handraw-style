@@ -879,6 +879,62 @@
         "FB-068": {
           "name_activation": "weak",
           "traits_activation": "strong"
+        },
+        "FB-069": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FB-070": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FB-071": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FC-035": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FE-070": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FE-071": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FF-020": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FF-021": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FF-022": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FF-023": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FG-027": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FG-028": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FG-029": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
+        },
+        "FH-048": {
+          "name_activation": "weak",
+          "traits_activation": "strong"
         }
       }
     }
