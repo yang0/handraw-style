@@ -285,7 +285,7 @@ def main() -> None:
         fail("copyable prompt must not contain style number or IDs")
     if "俏皮的手绘线条" in result.stdout or "playful hand-drawn linework" in result.stdout:
         fail("default prompt unexpectedly contains the fixed style anchor")
-    if "参考作者/风格名称：Poorly Drawn Lines / Reza Farazmand。" not in result.stdout or "Reference author/style name: Poorly Drawn Lines / Reza Farazmand." not in result.stdout:
+    if "参考作者/风格名称：极简圆头冷面条漫。" not in result.stdout or "Reference author/style name: 极简圆头冷面条漫." not in result.stdout:
         fail("default prompt is missing the author/style name")
     if "当前处于纯图模式，可切换为图文模式。" not in result.stdout:
         fail("default prompt must identify pure-image mode and offer the graphic-text switch")
