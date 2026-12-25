@@ -100,7 +100,7 @@
 
 | FB-005 · Maurice Sendak | Crosshatched Wild Storybook | 细线排线、怪物造型、童话荒诞、毛茸茸纹理。 |
 
-| FB-006 · Dr. Seuss | Bendy Absurd Storybook | 极端比例、弯曲结构、怪生物、流动线条、疯狂想象。 |
+| FB-006 · 奇趣弯曲荒诞绘本 | Whimsical Bendy Ink Storybook | 白底奇趣荒诞手绘绘本风，灵动流畅的蘸水钢笔墨线搭配细密排线阴影与复古低饱和淡彩水彩（橄榄绿、赭黄、暖棕、雾灰蓝）；人物、植物与建筑呈现夸张拉长、弯曲摇曳的弹性比例与怪诞奇思妙想，充满童话荒诞感与轻盈律动的线条张力。 |
 
 | FB-007 · Beatrix Potter | Naturalist Watercolor Animal Storybook | 精细水彩、自然主义动物、古典绘本、柔和纸张感。 |
 
