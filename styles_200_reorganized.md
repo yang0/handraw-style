@@ -194,7 +194,7 @@
 
 | FB-052 · Keiko Sena | Keiko Sena Whimsical Collage Paper-Cut Storybook | 参考绘本作者Keiko Sena |
 
-| FB-053 · Rotraut Susanne Berner | Rotraut Susanne Berner Bustling Wimmelbuch Line & Wash Storybook | 参考绘本作者Rotraut Susanne Berner |
+| FB-053 · 热闹全景线稿淡彩绘本 | Bustling Wimmelbuch Line and Wash Storybook | 热闹明快的全景式寻宝（Wimmelbuch）钢笔线稿淡彩绘本风；以细腻均匀、清晰连贯的深暖灰或炭黑细钢笔勾勒建筑、树木、街巷与人群轮廓，线稿清爽规整不杂乱；敷色采用轻透温润的透明水彩与淡彩平涂晕染，配色明朗温暖，常见奶油米墙、陶土红屋顶、嫩草绿、向阳黄与晴朗浅天蓝；采用开阔的多层次全景透视与错落分布的生活微场景，画面信息丰沛却层次清晰、充满探索趣味与烟火气息，通用于城市广场、市集街道、公园四季、图书馆社区、交通车站与儿童认知绘本。 |
 
 | FB-054 · Wolf Erlbruch | Wolf Erlbruch Philosophical Collage & Chalk Storybook | 参考绘本作者Wolf Erlbruch |
 
