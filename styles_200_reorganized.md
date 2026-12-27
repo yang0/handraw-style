@@ -280,7 +280,7 @@
 
 | FC-022 · Egon Schiele drawing | Angular Expressive Figure Line | 断裂敏感线条、细瘦人体、扭曲姿态、强情绪。 |
 
-| FC-023 · Jean Dubuffet | Raw Art-Brut Figure | Art Brut、粗糙线、人形符号、儿童式反精致。 |
+| FC-023 · 粗粝原生涂鸦风 | Raw Naive Expressionist Doodle | 粗粝反精致的蜡笔与油画棒手绘涂鸦质感、自由笨拙而富有生命力的抖动粗黑轮廓、童趣拙朴的概括造型与夸张比例、斑驳微粒纸纹与干擦笔触、明亮率性的撞色平涂点缀、无规矩透视与原生表现主义趣味。 |
 
 | FC-024 · Paul Klee | Poetic Geometric Symbol Figure | 细线几何、童真符号、诗意色块、抽象人物。 |
 
