@@ -70,7 +70,7 @@
 
 | FA-032 · Joann Sfar | Loose French Improvised Ink | 松散即兴法式墨线、轻微抖动与手绘停顿笔触、少量暖色水彩晕染点缀、俏皮略带怪诞的插画张力。 |
 
-| FA-033 · Charles M. Schulz | Minimal Newspaper Comic | 极简报纸漫画线、圆头小人物、低动作高人格、细微表情。 |
+| FA-033 · 极简复古报刊四格漫 | Minimal Vintage Newspaper Strip | 复古报纸漫画钢笔线条、略带微糙笔触的纯黑勾线、微暖米白纸底与轻淡网点纹理、简洁圆润的极简造型、低动作高神韵的日常幽默、依赖眉眼嘴角微变化表达情绪、纯平涂克制低饱和配色。 |
 
 | FA-034 · Bill Watterson | Elastic Sunday Strip | 松散弹性墨线、夸张儿童表情、强肢体动作、少量透明水彩；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；上色保留透明叠染、柔软边缘和纸纹，允许轻微颜色不均与留白。 |
 
