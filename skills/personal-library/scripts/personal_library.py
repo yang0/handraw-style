@@ -201,9 +201,13 @@ class Library:
 class Client:
     def __init__(self):
         profile_path = home() / "community_auth.json"
-        if not profile_path.exists():
-            raise ValueError("请先使用 community-share 绑定社区账号")
-        self.profile = json.loads(profile_path.read_text(encoding="utf-8"))
+        env_token = os.environ.get("HANDRAW_API_KEY", "").strip()
+        if profile_path.exists():
+            self.profile = json.loads(profile_path.read_text(encoding="utf-8"))
+        elif env_token:
+            self.profile = {"token": env_token, "base_url": BASE_URL}
+        else:
+            raise ValueError("请先运行 handraw_cloud.mjs login 扫码登录，或使用 community-share 绑定社区账号")
         base = self.profile.get("base_url", BASE_URL).rstrip("/")
         if base != BASE_URL:
             raise ValueError("社区同步只向 https://handraw-style.com 发送凭据")
@@ -212,18 +216,35 @@ class Client:
             jar.load(ignore_discard=True, ignore_expires=False)
         self.opener = urllib.request.build_opener(SameOriginRedirect(), urllib.request.HTTPCookieProcessor(jar))
 
+    def _bearer_token(self) -> str:
+        env_token = os.environ.get("HANDRAW_API_KEY", "").strip()
+        if env_token:
+            return env_token
+        for field in ("token", "access_token", "accessToken"):
+            val = self.profile.get(field)
+            if isinstance(val, str) and val.strip():
+                return val.strip()
+        api_key = self.profile.get("api_key")
+        if isinstance(api_key, str) and api_key.strip().startswith(("hwt_", "sk-hw-")):
+            return api_key.strip()
+        return ""
+
     def fetch(self, path: str, maximum: int = MAX_ARCHIVE) -> bytes:
         if not path.startswith("/studio/api/") or path.startswith("//") or ".." in path:
             raise ValueError("下载地址不属于本站资源 API")
         headers = {"Accept": "application/json", "X-Requested-With": "XMLHttpRequest",
                    "User-Agent": "HandRawStudio/1.0"}
-        if self.profile.get("api_key"):
-            headers["Api-Key"] = self.profile["api_key"]
-            username = self.profile.get("username", "")
-            if username and username.isascii():
-                headers["Api-Username"] = username
-        if self.profile.get("user_api_key"):
-            headers["User-Api-Key"] = self.profile["user_api_key"]
+        bearer = self._bearer_token()
+        if bearer:
+            headers["Authorization"] = f"Bearer {bearer}"
+        else:
+            if self.profile.get("api_key"):
+                headers["Api-Key"] = self.profile["api_key"]
+                username = self.profile.get("username", "")
+                if username and username.isascii():
+                    headers["Api-Username"] = username
+            if self.profile.get("user_api_key"):
+                headers["User-Api-Key"] = self.profile["user_api_key"]
         request = urllib.request.Request(BASE_URL + path, headers=headers)
         with self.opener.open(request, timeout=35) as response:
             if urllib.parse.urlsplit(response.url).netloc != "handraw-style.com":

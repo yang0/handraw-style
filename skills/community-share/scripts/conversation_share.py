@@ -236,16 +236,24 @@ class PostOutcomeUnknown(RuntimeError):
 
 
 class CommunityAPI:
-    def __init__(self, key):
-        if not key or not re.fullmatch(r"[A-Za-z0-9_-]{16,256}", key):
-            raise ValueError("个人API Key格式无效。")
+    def __init__(self, key, auth_mode="auto"):
+        if not key or not re.fullmatch(r"[A-Za-z0-9_.-]{16,256}", key):
+            raise ValueError("个人API Key或登录令牌格式无效。")
         self.key = key
+        if auth_mode == "auto":
+            self.auth_mode = "bearer" if key.startswith(("hwt_", "sk-hw-")) else "api_key"
+        else:
+            self.auth_mode = auth_mode
 
     def request(self, method, endpoint, data=None, content_type=None):
         if not endpoint.startswith("/") or endpoint.startswith("//"):
             raise ValueError("API路径无效。")
-        headers = {"Api-Key": self.key, "Accept": "application/json",
+        headers = {"Accept": "application/json",
                    "User-Agent": "HandrawConversationShare/1.0"}
+        if self.auth_mode == "bearer":
+            headers["Authorization"] = f"Bearer {self.key}"
+        else:
+            headers["Api-Key"] = self.key
         if content_type:
             headers["Content-Type"] = content_type
         request = urllib.request.Request(BASE_URL + endpoint, data=data,
@@ -339,17 +347,21 @@ class CommunityAPI:
 
 
 def load_key(auth_file=DEFAULT_AUTH):
-    key = os.environ.get("HANDRAW_COMMUNITY_API_KEY", "").strip()
-    if key:
-        return key
-    candidates = [Path(auth_file), Path.home() / ".handraw-style/community_auth.json",
+    for env_name in ("HANDRAW_COMMUNITY_API_KEY", "HANDRAW_API_KEY"):
+        key = os.environ.get(env_name, "").strip()
+        if key:
+            return key
+    profile_home = Path(os.environ.get("HANDRAW_PROFILE_HOME", str(Path.home() / ".handraw-style"))).expanduser()
+    candidates = [Path(auth_file), profile_home / "community_auth.json",
                   PACKAGE_ROOT / "client/cache/community_auth.json"]
     for path in candidates:
         if path.is_file():
             data = json.loads(path.read_text(encoding="utf-8"))
-            if data.get("api_key"):
-                return data["api_key"]
-    raise APIRejected("尚未绑定手绘风账号，请先绑定个人API Key。")
+            for field in ("token", "access_token", "accessToken", "api_key"):
+                val = data.get(field)
+                if isinstance(val, str) and val.strip():
+                    return val.strip()
+    raise APIRejected("尚未绑定手绘风账号，请先运行 handraw_cloud.mjs login 扫码登录或绑定个人API Key。")
 
 
 def publish_draft(path, api):

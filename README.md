@@ -32,9 +32,12 @@
 > ### 🚀 三种使用方式（按需选择，三端画风与配方互通）
 > | 使用方式 | 适合人群 | 核心优势 | 入口 |
 > | :--- | :--- | :--- | :--- |
-> | **🌐 官网在线创作台** | 零配置尝鲜 / 手机与网页直出 | 免梯子免 API Key，注册验证即送免费生图体验 + 20 积分；含社区实测作品广场与爆款灵感库 | **[👉 打开 handraw-style.com ↗](https://handraw-style.com/?utm_source=github_readme)** |
+> | **🌐 官网在线创作台** | 零配置尝鲜 / 手机与网页直出 | 免梯子免 API Key，新号注册即送 **10 张免费 1K 生图额度** + 20 积分，用完支持微信/支付宝 ¥1–¥10 起按量即充；含作品广场与灵感库 | **[👉 打开 handraw-style.com ↗](https://handraw-style.com/?utm_source=github_readme)** |
 > | **💻 桌面工作台客户端** | 高频创作者 / 小红书图文 / 批量配图 | Windows & macOS 原生体验：画册秒搜对比、一键做全套小红书图文、自带灵感库、长文批量配图、社群共享自定义画风/图型/提示词、画风库自动更新 | **[👉 下载客户端（国内加速直链）↗](https://handraw-style.com/?view=download&utm_source=github_readme)** |
-> | **🧩 开源 Skill（本仓库）** | Codex / Claude Code / Cursor 用户 | 永久免费开源、离线生成中英双语提示词与本地画廊浏览，支持与官网账号同步个人画风 | 见下方「安装」章节 |
+> | **🧩 开源 Skill（本仓库）** | Codex / Claude Code / Cursor / OpenClaw 用户 | 永久免费开源、离线生成中英双语提示词与本地画廊浏览；**内置零依赖云端直出 CLI**（无需配置任何外部服务，与官网共用钱包与免费额度） | 见下方「安装」章节 |
+>
+> **⚡ 对话内零配置云端直出 CLI（Node.js 18+ 零 `npm install` 依赖）**：
+> 安装本仓库后即可在 Claude Code / Codex / Cursor / OpenClaw 对话中直接说「直接出图 / 全自动出图」，或直接运行内置脚本 `node <handraw-cloud目录>/scripts/handraw_cloud.mjs login`（3 秒微信扫码登录）与 `generate` / `batch` / `recharge`（新号共享官网 **10 张免费 1K 额度**，用完按量即充，¥1–¥10 起微信/支付宝扫码即用，详见 [handraw-cloud/SKILL.md](skills/handraw-cloud/SKILL.md)）。
 >
 > 📚 延伸文档：**[官方飞书知识库 ↗](https://ecmn3m3i17.feishu.cn/wiki/space/7689222460876524523?ccm_open_type=lark_wiki_spaceLink&open_tab_from=wiki_home)**（常见问题速查与社群变现案例） · **[官网灵感库 ↗](https://handraw-style.com/?view=inspirations&utm_source=github_readme)** · **[官网作品广场 ↗](https://handraw-style.com/?view=works&utm_source=github_readme)**
 
@@ -209,9 +212,10 @@ FH-039 (193)号风格，主题：大唐夜宴
 
 ![风格精选预览（FA-001–FA-016）](images/A_001-016.webp)
 
+- 🌐 **[👉 打开手绘风格在线画廊（高清全库 · 独家限定画风 · 一键直出）↗](https://handraw-style.com/?view=styles&utm_source=github_readme)**
 - 🖼️ **[👉 查看更多手绘与写实风格图片（396 种完整风格拼图大表，支持 FA~FI / 001–396 检索）](STYLES.md)**
 - 📄 **[查看风格详细参数表（396 种风格 Markdown 详细表格与特征描述）](styles_200_reorganized.md)**
-- 💻 *（本地离线使用：可在本地浏览器打开 `skills/handdraw-style-prompter/gallery/index.html` 交互检索与放大）*
+- 💻 *（本地离线备用：可在系统浏览器打开 `skills/handdraw-style-prompter/gallery/index.html` 交互检索与放大）*
 
 ## 排版图型展示
 

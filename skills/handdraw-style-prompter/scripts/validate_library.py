@@ -612,6 +612,7 @@ def main() -> None:
         ROOT / "skills" / "custom-asset-manager" / "SKILL.md",
         ROOT / "skills" / "ip-designer" / "SKILL.md",
         ROOT / "skills" / "couple-photo-orchestrator" / "SKILL.md",
+        ROOT / "skills" / "handraw-cloud" / "SKILL.md",
     ]:
         if sf.exists():
             content = sf.read_text(encoding="utf-8")
