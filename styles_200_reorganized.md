@@ -274,7 +274,7 @@
 
 | FC-019 · Raymond Pettibon | Punk Ink-and-Text Editorial | 黑墨速写、朋克线稿、文字并置、粗粝社论；保留明显手绘笔压、停顿与轻微不齐整感，让轮廓产生真实纸上绘制的节奏；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。 |
 
-| FC-020 · George Condo drawing | Grotesque Classical-Comic Portrait | 扭曲五官、怪表情、古典人物与漫画混合；人物轮廓优先于细节堆砌，脸型、头身比例与手脚形状要形成清楚而独立的视觉语言；表情与肢体动作要服从该风格的人格机制，避免回落为统一的标准Q版表情。 |
+| FC-020 · 古典荒诞漫画肖像 | Satirical Classical-Comic Caricature | 古典肖像与荒诞漫画结合的讽刺漫像技法：略带顿挫的钢笔黑线勾勒配排线阴影，叠加低饱和复古水彩淡彩平涂；五官夸张不对称、神态古怪诙谐，轮廓先于细节堆砌，头身比例与手脚造型具强烈识别度，以生动戏剧张力替代千篇一律的Q版甜笑。 |
 
 | FC-021 · Henri de Toulouse-Lautrec | Flat Belle-Époque Poster Figure | 海报式人物、简化轮廓、平面色块、都市生活。 |
 
