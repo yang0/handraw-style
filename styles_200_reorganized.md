@@ -615,7 +615,7 @@
 
 | FG-011 · 黑白恐怖漫画 | Black and White Horror Manga Style | 精密排线、高对比实黑、留白式悬念 |
 
-| FG-012 · 久保带人《BLEACH》 | Tite Kubo Bleach Manga Style | |
+| FG-012 · 锋利黑白高反差漫风 | High-Contrast Angular Ink Manga | 锐利棱角分明的日系青年热血墨线漫画技法：极高反差的纯黑大面积剪影色块与纯白强光留白硬切分割，配锋利疾速的毛笔飞白墨迹与极少量绯红/朱红泼墨几何色块点缀；人物或主体比例修长挺拔、眼神冷冽张扬，常用低角度仰视与大胆倾斜对角线构图，服装衣摆与飘带动势凌厉，画面极具现代平面海报张力与时尚冲击感。 |
 
 | FG-013 · 藤本树《电锯人》 | Tatsuki Fujimoto Chainsaw Man Manga Style | |
 
