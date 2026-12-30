@@ -16,7 +16,7 @@
 
 | FA-005 · Shel Silverstein | Childlike Free-Line Humor | 极简黑线、儿童式自由造型、荒诞动作、低细节。 |
 
-| FA-006 · Edward Gorey | Victorian Crosshatch Gothic Cartoon | 黑白钢笔、密集排线、维多利亚气息、古怪冷峻黑色幽默。 |
+| FA-006 · 维多利亚排线冷幽默漫风 | Victorian Crosshatch Ink Caricature | 纯黑白钢笔墨线绘制，通篇以细密规整的平行排线与交叉排线塑造质感与暗部；纯白纸底留白克制，造型瘦长古怪带古典欧式长袍与复古服饰剪影感；人物五官简省、眼神圆瞪呆滞或冷面凝视，散发古怪荒诞、克制冷峻的古典黑色幽默戏剧氛围。 |
 
 | FA-007 · Ronald Searle | Frenetic Scratch-Ink Caricature | 狂躁钢笔、断裂墨线、细长人体、尖锐夸张、动态极强。 |
 
