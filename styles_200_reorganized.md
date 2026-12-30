@@ -801,7 +801,7 @@
 
 | FI-023 · Saul Leiter / 索尔·莱特 | Saul Leiter Poetic Rainy Street & Window Reflection Color Photography | 美国诗意街头倒影与彩色胶片摄影先驱，代表作：《Early Color》 |
 
-| FI-024 · Slim Aarons / 斯利姆·亚伦斯 | Slim Aarons Luxurious Poolside Resort & Villa High-Society Photography | 美国复古名流度假摄影大师，代表作：《池畔闲谈》(Poolside Gossip) |
+| FI-024 · 复古明媚日光胶片摄影 | Mid-Century Sunlit Color Film Editorial | 二十世纪中叶复古明媚彩色胶片摄影美学，清澈充沛的自然日光与利落几何光影，通透的青绿蓝色系与暖珊瑚红、日光奶油白形成鲜明柔和的色彩对比；高光纯净舒展、暗部通透明亮不沉闷，中广角纪实透视（35mm至50mm）呈现均衡清晰的景深与通透空气感，保留细腻有机胶片微颗粒与怀旧画刊般的明朗松弛质感；主题完全解耦，画面主体、服饰与环境100%由提示词决定，通用于人物肖像、餐饮静物、建筑空间与户外风景等各类题材。 |
 
 | FI-025 · Daido Moriyama / 森山大道 | Daido Moriyama Grainy High-Contrast Noir Street Photography | 日本粗颗粒高反差黑白街头摄影大师，代表作：《野犬》《新宿》 |
 
