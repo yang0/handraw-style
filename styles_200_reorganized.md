@@ -162,7 +162,7 @@
 
 | FB-036 · Liz Climo | Liz Climo Minimal Animal Cartoon Storybook | 参考绘本作者Liz Climo |
 
-| FB-037 · Naoko Takagi | Naoko Takagi Warm Daily Life Storybook | 参考绘本作者Naoko Takagi |
+| FB-037 · 日系暖意彩铅日常绘本 | Warm Colored-Pencil Daily Storybook | 温暖治愈的日系彩铅与淡彩日常绘本风格。采用略带手绘呼吸感的深棕褐色细铅笔与针管笔勾线，线条松弛微颤、圆润亲和，避免生硬纯黑矢量边框；上色融合通透轻盈的水彩淡彩晕染与细腻干性彩铅排线肌理，呈现柔和微粒的哑光棉质画纸质感。整体采用低至中饱和度的暖调色系，以米白、奶油浅棕、暖赭色为基底，点缀柔和灰绿、浅雾蓝与淡珊瑚粉，光线为均匀柔和的漫射自然光，无强烈硬阴影与高反差戏剧光影。造型概括圆润、比例轻巧放松，保留手绘的微瑕与亲和力；构图舒朗透气，以轻盈的平面层次和适度留白突出视觉主体，杜绝3D立体感、照片级写实、厚涂油画感与商业数码锐利渲染。 |
 
 | FB-038 · Yoko Sano | Yoko Sano Whimsical Crayon & Watercolor Storybook | 参考绘本作者Yoko Sano |
 
