@@ -256,7 +256,7 @@
 
 | FC-010 · Paul Rand | Playful Modernist Collage Character | 拼贴、玩具式图形、几何人物、现代主义幽默。 |
 
-| FC-011 · Milton Glaser | Retro Pop Editorial Figure | 复古社论、强轮廓、波普色彩、海报化人物。 |
+| FC-011 · 复古波普社论海报风 | Retro Pop Editorial Poster | 复古社论波普丝网海报美学，利落大胆的纯黑钢笔轮廓线与高反差纯黑剪影色块塑造明确造型，搭配高饱和平涂波普色块（如朱红、亮粉、钴蓝、芥末黄与暖米白纸底）形成醒目撞色层次；表面带有克制的哑光复古印刷纸纹与细微丝网套印肌理，无柔和渐变、无3D体积渲染、无照片写实光影；构图简洁有力、海报化节奏鲜明，主体轮廓凝练突出且留白舒朗，题材与主体完全由用户输入决定，通用于人物肖像、节日贺卡、生活静物与都市插画等各类场景。 |
 
 | FC-012 · Seymour Chwast | Bold Retro Advertising Cartoon | 粗线、复古广告、怪趣人物、Push Pin 气质。 |
 
